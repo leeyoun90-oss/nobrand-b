@@ -1,15 +1,76 @@
 {
-  "updatedAt": "2026-12-01T09:00:42+09:00",
-  "since": "2026-11-24",
+  "updatedAt": "2026-12-02T09:48:02+09:00",
+  "since": "2026-11-25",
   "sources": {
-    "OpenAI": "9건",
+    "OpenAI": "4건",
     "Google DeepMind": "실패 (ParseError: not well-formed (invalid token): line 1, column 0)",
     "Hugging Face": "10건",
     "TLDR AI": "5건",
-    "GitHub": "48건"
+    "GitHub": "49건"
   },
-  "count": 245,
+  "count": 259,
   "items": [
+    {
+      "id": "openai-574d73863e",
+      "source": "OpenAI",
+      "sourceKey": "openai",
+      "sourceType": "AI 기업 블로그",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "2026-12-02",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
+      "id": "hf-8ce253a3f8",
+      "source": "Hugging Face",
+      "sourceKey": "hf",
+      "sourceType": "AI 기업 블로그",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published": "2026-12-02",
+      "tag": "개발 도구",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
+      "id": "hf-9481c9bad7",
+      "source": "Hugging Face",
+      "sourceKey": "hf",
+      "sourceType": "AI 기업 블로그",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published": "2026-12-02",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
+      "id": "github-f9cef35148",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "vistagrove86/cherry-studio-llm-local-ai",
+      "url": "https://github.com/vistagrove86/cherry-studio-llm-local-ai",
+      "published": "2026-12-01",
+      "tag": "AI 활용",
+      "description": "Cherry LLM, Cherry LLM Download Free Windows x64, Cherry LLM Pro Portable Studio Setup, Cherry Llm Local AI",
+      "stars": 197,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "cherry",
+        "cherry-llm",
+        "cherry-llm-download",
+        "cherry-llm-free",
+        "cherry-llm-portable",
+        "cherry-llm-pro",
+        "cherry-llm-setup"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
     {
       "id": "hf-e093bb0035",
       "source": "Hugging Face",
@@ -47,6 +108,43 @@
       "collectedAt": "2026-12-01T09:00:42+09:00"
     },
     {
+      "id": "tldr-85662572f7",
+      "source": "TLDR AI",
+      "sourceKey": "tldr",
+      "sourceType": "뉴스레터",
+      "title": "OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈",
+      "url": "https://tldr.tech/ai/2026-12-01",
+      "published": "2026-12-01",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
+      "id": "github-5c77c8b3af",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "published": "2026-11-30",
+      "tag": "개발 도구",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "stars": 504,
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
       "id": "github-18bc85039c",
       "source": "GitHub",
       "sourceKey": "github",
@@ -56,7 +154,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
-      "stars": 502,
+      "stars": 497,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -81,7 +179,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Applio Fp8, Applio Fp8 Windows, Applio Fp8, Applio",
-      "stars": 331,
+      "stars": 325,
       "language": "Python",
       "topics": [
         "applio",
@@ -106,7 +204,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Facefusion Fp8, Facefusion Fp8 Windows, Facefusion Fp8, FaceFusion",
-      "stars": 326,
+      "stars": 325,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -122,31 +220,6 @@
       "collectedAt": "2026-12-01T09:00:42+09:00"
     },
     {
-      "id": "github-f5947f1436",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "samlheath/ldsr-portable-x64",
-      "url": "https://github.com/samlheath/ldsr-portable-x64",
-      "published": "2026-11-30",
-      "tag": "AI 모델",
-      "description": "Ldsr Portable, Ldsr Portable Windows, Ldsr Portable, LDSR",
-      "stars": 285,
-      "language": "Python",
-      "topics": [
-        "comfyui",
-        "ldsr",
-        "ldsr-2026",
-        "ldsr-installer",
-        "ldsr-portable",
-        "ldsr-portable-x64",
-        "ldsr-pro",
-        "ldsr-setup"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-01T09:00:42+09:00"
-    },
-    {
       "id": "github-30b1e52668",
       "source": "GitHub",
       "sourceKey": "github",
@@ -156,7 +229,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-      "stars": 285,
+      "stars": 283,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -172,6 +245,31 @@
       "collectedAt": "2026-12-01T09:00:42+09:00"
     },
     {
+      "id": "github-f5947f1436",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "samlheath/ldsr-portable-x64",
+      "url": "https://github.com/samlheath/ldsr-portable-x64",
+      "published": "2026-11-30",
+      "tag": "AI 모델",
+      "description": "Ldsr Portable, Ldsr Portable Windows, Ldsr Portable, LDSR",
+      "stars": 281,
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "ldsr",
+        "ldsr-2026",
+        "ldsr-installer",
+        "ldsr-portable",
+        "ldsr-portable-x64",
+        "ldsr-pro",
+        "ldsr-setup"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-01T09:00:42+09:00"
+    },
+    {
       "id": "github-abec8d355c",
       "source": "GitHub",
       "sourceKey": "github",
@@ -181,7 +279,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Swarmui Cuda, Swarmui Cuda Windows, Swarmui Cuda, SwarmUI",
-      "stars": 274,
+      "stars": 272,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -206,7 +304,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Fooocus Fp8, Fooocus Fp8 Windows, Fooocus Fp8, Fooocus",
-      "stars": 249,
+      "stars": 248,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -231,7 +329,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Gpt4All, Gpt4All Windows, Gpt4All, GPT4All",
-      "stars": 239,
+      "stars": 234,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -256,7 +354,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Upscayl Local Ai, Upscayl Local Ai Windows, Upscayl Local Ai, Upscayl",
-      "stars": 217,
+      "stars": 215,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -295,6 +393,130 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-01T09:00:42+09:00"
+    },
+    {
+      "id": "github-51ee584355",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "Jeffereyn163/gpt2-webui",
+      "url": "https://github.com/Jeffereyn163/gpt2-webui",
+      "published": "2026-11-30",
+      "tag": "AI 모델",
+      "description": "Gpt2 Webui, Gpt2 Webui Windows, Gpt2 Webui, gpt2",
+      "stars": 208,
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "gpt2",
+        "gpt2-2026",
+        "gpt2-installer",
+        "gpt2-portable",
+        "gpt2-pro",
+        "gpt2-setup",
+        "gpt2-webui"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
+      "id": "github-e8bbd582e5",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "reeves403/uncensored-fp8",
+      "url": "https://github.com/reeves403/uncensored-fp8",
+      "published": "2026-11-30",
+      "tag": "AI 모델",
+      "description": "Local Studio Uncensored Fp8, Uncensored Fp8, Local Studio, Uncensored Fp8",
+      "stars": 196,
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "cuda",
+        "llm",
+        "local-studio",
+        "ollama",
+        "stable-diffusion",
+        "uncensored-fp8"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
+      "id": "github-09656ff76f",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "pebblelumen31/pinokio-local-ai",
+      "url": "https://github.com/pebblelumen31/pinokio-local-ai",
+      "published": "2026-11-30",
+      "tag": "AI 모델",
+      "description": "Pinokio Local Ai, Pinokio Local Ai Windows, Pinokio Local Ai, Pinokio",
+      "stars": 193,
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "llm",
+        "ollama",
+        "pinokio",
+        "pinokio-2026",
+        "pinokio-installer",
+        "pinokio-local-ai",
+        "pinokio-portable"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
+      "id": "github-8ec5f77fd0",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "bekov001/dsh-android",
+      "url": "https://github.com/bekov001/dsh-android",
+      "published": "2026-11-30",
+      "tag": "개발 도구",
+      "description": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
+      "stars": 137,
+      "language": "Kotlin",
+      "topics": [
+        "ai-agents",
+        "android",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-mobile",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
+      "id": "github-bc9a9be776",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "xintu1314/screenbench",
+      "url": "https://github.com/xintu1314/screenbench",
+      "published": "2026-11-30",
+      "tag": "개발 도구",
+      "description": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+      "stars": 120,
+      "language": "HTML",
+      "topics": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-system",
+        "mcp",
+        "mcp-server",
+        "ui-design",
+        "vibe-coding"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
     },
     {
       "id": "openai-56ed04547c",
@@ -378,7 +600,7 @@
       "published": "2026-11-29",
       "tag": "개발 도구",
       "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
-      "stars": 114,
+      "stars": 131,
       "language": "Shell",
       "topics": [
         "ai-agent",
@@ -425,7 +647,7 @@
       "published": "2026-11-28",
       "tag": "개발 도구",
       "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-      "stars": 222,
+      "stars": 330,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -450,7 +672,7 @@
       "published": "2026-11-28",
       "tag": "개발 도구",
       "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-      "stars": 189,
+      "stars": 223,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -475,7 +697,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 3298,
+      "stars": 3675,
       "language": "Python",
       "topics": [
         "ccpa",
@@ -500,7 +722,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": 1521,
+      "stars": 1661,
       "language": "Rust",
       "topics": [
         "browser-extension",
@@ -516,6 +738,31 @@
       "collectedAt": "2026-11-29T08:50:27+09:00"
     },
     {
+      "id": "github-799ef6f305",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "published": "2026-11-27",
+      "tag": "개발 도구",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "stars": 560,
+      "language": "TypeScript",
+      "topics": [
+        "agile",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "git-worktree"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
       "id": "github-5214d84905",
       "source": "GitHub",
       "sourceKey": "github",
@@ -525,7 +772,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
-      "stars": 228,
+      "stars": 245,
       "language": "Go",
       "topics": [
         "ai-agents",
@@ -539,6 +786,31 @@
       "collectedAt": "2026-11-29T08:50:27+09:00"
     },
     {
+      "id": "github-8e90d94f23",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "EnesKeremAYDIN/SeniorMode",
+      "url": "https://github.com/EnesKeremAYDIN/SeniorMode",
+      "published": "2026-11-27",
+      "tag": "개발 도구",
+      "description": "Real-world engineering knowledge for AI coding agents.",
+      "stars": 215,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-coding",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "developer-tools",
+        "gemini-cli-extension",
+        "local-first"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
       "id": "github-627069b916",
       "source": "GitHub",
       "sourceKey": "github",
@@ -548,7 +820,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
-      "stars": 212,
+      "stars": 164,
       "language": "HTML",
       "topics": [
         "ai-gateway",
@@ -572,7 +844,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
-      "stars": 212,
+      "stars": 163,
       "language": "HTML",
       "topics": [
         "ai",
@@ -597,7 +869,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "AI Image Generator Prompts: Openly Available Prompt Corpus for Methodical Evaluation",
-      "stars": 211,
+      "stars": 163,
       "language": "HTML",
       "topics": [
         "ai-art-prompts",
@@ -622,7 +894,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "Community-Driven Crypto Accumulation Scanner with Telegram Alerts and Rich Features",
-      "stars": 211,
+      "stars": 163,
       "language": "HTML",
       "topics": [
         "asyncio",
@@ -638,31 +910,6 @@
       "collectedAt": "2026-11-28T08:57:57+09:00"
     },
     {
-      "id": "github-5ee74a90d3",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "Ndarrr07/pro-llm-api-hub",
-      "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
-      "published": "2026-11-27",
-      "tag": "개발 도구",
-      "description": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
-      "stars": 211,
-      "language": "HTML",
-      "topics": [
-        "ai-api",
-        "api-list",
-        "awesome-list",
-        "dataset",
-        "free-api",
-        "free-apis",
-        "free-llm",
-        "free-llm-api"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-11-28T08:57:57+09:00"
-    },
-    {
       "id": "github-497858fa62",
       "source": "GitHub",
       "sourceKey": "github",
@@ -672,7 +919,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "Interview Copilot: EdTech Platform Connecting Learning to Your Dream Career",
-      "stars": 211,
+      "stars": 163,
       "language": "HTML",
       "topics": [
         "agentic-ai",
@@ -697,7 +944,7 @@
       "published": "2026-11-27",
       "tag": "AI 모델",
       "description": "EchoMind: Local-First Voice Memory Assistant with Live Transcription and Private RAG",
-      "stars": 210,
+      "stars": 163,
       "language": "HTML",
       "topics": [
         "accessibility",
@@ -713,6 +960,31 @@
       "collectedAt": "2026-11-28T08:57:57+09:00"
     },
     {
+      "id": "github-5ee74a90d3",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "Ndarrr07/pro-llm-api-hub",
+      "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+      "published": "2026-11-27",
+      "tag": "개발 도구",
+      "description": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
+      "stars": 162,
+      "language": "HTML",
+      "topics": [
+        "ai-api",
+        "api-list",
+        "awesome-list",
+        "dataset",
+        "free-api",
+        "free-apis",
+        "free-llm",
+        "free-llm-api"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-11-28T08:57:57+09:00"
+    },
+    {
       "id": "github-22289bdf9c",
       "source": "GitHub",
       "sourceKey": "github",
@@ -722,7 +994,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
-      "stars": 208,
+      "stars": 160,
       "language": "HTML",
       "topics": [
         "ai",
@@ -787,29 +1059,29 @@
       "collectedAt": "2026-11-28T08:57:57+09:00"
     },
     {
-      "id": "github-237abfc39f",
+      "id": "github-4812f4f33a",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "uxpilot-ai/frontend-design-skill",
-      "url": "https://github.com/uxpilot-ai/frontend-design-skill",
+      "title": "quietbig/image-line-sytrus",
+      "url": "https://github.com/quietbig/image-line-sytrus",
       "published": "2026-11-26",
       "tag": "개발 도구",
-      "description": "Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code",
-      "stars": 205,
-      "language": null,
+      "description": "Image Line Sytrus: hybrid FM and subtractive synthesizer plugin for Windows 10/11, with six-operator FM engine, drawable envelope and LFO curves, per-part effect racks and harmonic oscillator editing for sound design and electronic music production.",
+      "stars": 253,
+      "language": "Rust",
       "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "design-to-code",
-        "frontend-design",
-        "mcp"
+        "animation",
+        "canvas",
+        "claude",
+        "computer-vision",
+        "discord",
+        "docker-image",
+        "dockerfile",
+        "generative-ai"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-11-26T08:56:06+09:00"
+      "collectedAt": "2026-11-30T08:53:52+09:00"
     },
     {
       "id": "github-26cd3abe44",
@@ -821,7 +1093,7 @@
       "published": "2026-11-26",
       "tag": "개발 도구",
       "description": "Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity, Codex, Gemini CLI, Cursor and more. Adapted from google-deepmind/robotics-antigravity-plugin (Apache-2.0).",
-      "stars": 183,
+      "stars": 221,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -837,29 +1109,29 @@
       "collectedAt": "2026-11-28T08:57:57+09:00"
     },
     {
-      "id": "github-4812f4f33a",
+      "id": "github-237abfc39f",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "quietbig/image-line-sytrus",
-      "url": "https://github.com/quietbig/image-line-sytrus",
+      "title": "uxpilot-ai/frontend-design-skill",
+      "url": "https://github.com/uxpilot-ai/frontend-design-skill",
       "published": "2026-11-26",
       "tag": "개발 도구",
-      "description": "Image Line Sytrus: hybrid FM and subtractive synthesizer plugin for Windows 10/11, with six-operator FM engine, drawable envelope and LFO curves, per-part effect racks and harmonic oscillator editing for sound design and electronic music production.",
-      "stars": 169,
-      "language": "Rust",
+      "description": "Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code",
+      "stars": 206,
+      "language": null,
       "topics": [
-        "animation",
-        "canvas",
-        "claude",
-        "computer-vision",
-        "discord",
-        "docker-image",
-        "dockerfile",
-        "generative-ai"
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "design-to-code",
+        "frontend-design",
+        "mcp"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-11-30T08:53:52+09:00"
+      "collectedAt": "2026-11-26T08:56:06+09:00"
     },
     {
       "id": "github-5b16a94e93",
@@ -887,31 +1159,6 @@
       "collectedAt": "2026-11-30T08:53:52+09:00"
     },
     {
-      "id": "github-e9c2bf36ed",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "skillland-io/skills",
-      "url": "https://github.com/skillland-io/skills",
-      "published": "2026-11-26",
-      "tag": "개발 도구",
-      "description": "Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.",
-      "stars": 157,
-      "language": null,
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "skill-md",
-        "skills"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-11-30T08:53:52+09:00"
-    },
-    {
       "id": "github-e470ca3f85",
       "source": "GitHub",
       "sourceKey": "github",
@@ -921,7 +1168,7 @@
       "published": "2026-11-26",
       "tag": "개발 도구",
       "description": "Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)",
-      "stars": 144,
+      "stars": 163,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -937,6 +1184,31 @@
       "collectedAt": "2026-11-29T08:50:27+09:00"
     },
     {
+      "id": "github-e9c2bf36ed",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "skillland-io/skills",
+      "url": "https://github.com/skillland-io/skills",
+      "published": "2026-11-26",
+      "tag": "개발 도구",
+      "description": "Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.",
+      "stars": 162,
+      "language": null,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "skill-md",
+        "skills"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-11-30T08:53:52+09:00"
+    },
+    {
       "id": "github-d2c8df347a",
       "source": "GitHub",
       "sourceKey": "github",
@@ -946,7 +1218,7 @@
       "published": "2026-11-26",
       "tag": "개발 도구",
       "description": "Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer, Google Maps e API para o seu agente. Aberto e grátis. Roda no seu PC, VPS ou Vercel.",
-      "stars": 115,
+      "stars": 122,
       "language": "TypeScript",
       "topics": [
         "agentes-de-ia",
@@ -1131,7 +1403,7 @@
       "published": "2026-11-25",
       "tag": "AI 모델",
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": 4198,
+      "stars": 4592,
       "language": "Assembly",
       "topics": [
         "assembly",
@@ -1156,7 +1428,7 @@
       "published": "2026-11-25",
       "tag": "개발 도구",
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "stars": 4105,
+      "stars": 4541,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -1206,7 +1478,7 @@
       "published": "2026-11-25",
       "tag": "개발 도구",
       "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
-      "stars": 279,
+      "stars": 313,
       "language": "TypeScript",
       "topics": [
         "aeo",
@@ -1219,6 +1491,28 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-11-28T08:57:57+09:00"
+    },
+    {
+      "id": "github-bc1296846f",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "IgorAherne/Spellcast3d",
+      "url": "https://github.com/IgorAherne/Spellcast3d",
+      "published": "2026-11-25",
+      "tag": "AI 활용",
+      "description": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram",
+      "stars": 237,
+      "language": "Python",
+      "topics": [
+        "3d",
+        "game-development",
+        "gamedev",
+        "games",
+        "generative-ai"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-01T09:00:42+09:00"
     },
     {
       "id": "github-aa2eb1df73",
@@ -1244,28 +1538,6 @@
       "collectedAt": "2026-11-27T09:02:14+09:00"
     },
     {
-      "id": "github-bc1296846f",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "IgorAherne/Spellcast3d",
-      "url": "https://github.com/IgorAherne/Spellcast3d",
-      "published": "2026-11-25",
-      "tag": "AI 활용",
-      "description": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram",
-      "stars": 125,
-      "language": "Python",
-      "topics": [
-        "3d",
-        "game-development",
-        "gamedev",
-        "games",
-        "generative-ai"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-01T09:00:42+09:00"
-    },
-    {
       "id": "github-e4e3609595",
       "source": "GitHub",
       "sourceKey": "github",
@@ -1275,7 +1547,7 @@
       "published": "2026-11-25",
       "tag": "개발 도구",
       "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
-      "stars": 118,
+      "stars": 137,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -1300,7 +1572,7 @@
       "published": "2026-11-25",
       "tag": "개발 도구",
       "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
-      "stars": 106,
+      "stars": 136,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -1325,7 +1597,7 @@
       "published": "2026-11-25",
       "tag": "개발 도구",
       "description": "歸藏 MAGI-2 Skill：打通 Video to Code（视频转一镜到底交互网页）与 Code to Video（代码动作预演控制 AI 视频）的 Agent Skill，内置 MAGI-2 提示词优化与 LibTV MCP 修复。AI Agent Skill for Antigravity, Claude Code & Codex.",
-      "stars": 101,
+      "stars": 106,
       "language": "Python",
       "topics": [
         "agent-skill",
@@ -1350,7 +1622,7 @@
       "published": "2026-11-25",
       "tag": "개발 도구",
       "description": "零依赖 macOS CLI & MCP 桥接工具：零 Token 复用 Codex 原生 Sky Computer Use 引擎，让 Antigravity / Claude Code / Cursor / T3 Code 等后台操控原生应用 | Zero-dependency macOS CLI & MCP bridge to Codex's native Sky Computer Use (0 Codex tokens, Touch ID allowlist)",
-      "stars": 81,
+      "stars": 86,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -1439,6 +1711,27 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-11-29T08:50:27+09:00"
+    },
+    {
+      "id": "github-4d7434e050",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "LightDecision/lightdecision-1",
+      "url": "https://github.com/LightDecision/lightdecision-1",
+      "published": "2026-11-25",
+      "tag": "AI 모델",
+      "description": "An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "stars": 32,
+      "language": "Python",
+      "topics": [
+        "decision-model",
+        "large-language-models",
+        "multimodal",
+        "system-1"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
     },
     {
       "id": "hf-16565a3f5d",
