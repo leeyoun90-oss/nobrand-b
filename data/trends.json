@@ -1,15 +1,138 @@
 {
-  "updatedAt": "2026-12-02T09:48:02+09:00",
-  "since": "2026-11-25",
+  "updatedAt": "2026-12-03T10:06:04+09:00",
+  "since": "2026-11-26",
   "sources": {
-    "OpenAI": "4건",
-    "Google DeepMind": "실패 (ParseError: not well-formed (invalid token): line 1, column 0)",
-    "Hugging Face": "10건",
+    "OpenAI": "8건",
+    "Google DeepMind": "2건",
+    "Hugging Face": "11건",
     "TLDR AI": "5건",
-    "GitHub": "49건"
+    "GitHub": "46건"
   },
-  "count": 259,
+  "count": 281,
   "items": [
+    {
+      "id": "github-d98472028d",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "published": "2026-12-03",
+      "tag": "개발 도구",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 835,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "github-dd9c81a0c3",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "PrivateInverter/ComfyUI",
+      "url": "https://github.com/PrivateInverter/ComfyUI",
+      "published": "2026-12-03",
+      "tag": "개발 도구",
+      "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
+      "stars": 215,
+      "language": null,
+      "topics": [
+        "ai",
+        "comfyui",
+        "custom-nodes",
+        "desktop-app",
+        "diffusion",
+        "flux",
+        "generative-ai",
+        "gpu"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "openai-f2921a4160",
+      "source": "OpenAI",
+      "sourceKey": "openai",
+      "sourceType": "AI 기업 블로그",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "2026-12-03",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "openai-94e1925493",
+      "source": "OpenAI",
+      "sourceKey": "openai",
+      "sourceType": "AI 기업 블로그",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "2026-12-03",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "hf-622a06fa28",
+      "source": "Hugging Face",
+      "sourceKey": "hf",
+      "sourceType": "AI 기업 블로그",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published": "2026-12-03",
+      "tag": "개발 도구",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "hf-1892b127ca",
+      "source": "Hugging Face",
+      "sourceKey": "hf",
+      "sourceType": "AI 기업 블로그",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "published": "2026-12-03",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "github-e74fcf9259",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "matheusmongarde/zapflow",
+      "url": "https://github.com/matheusmongarde/zapflow",
+      "published": "2026-12-02",
+      "tag": "개발 도구",
+      "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+      "stars": 262,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "baileys",
+        "brasil",
+        "chatbot",
+        "claude",
+        "crm",
+        "kanban",
+        "mcp"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
     {
       "id": "openai-574d73863e",
       "source": "OpenAI",
@@ -47,6 +170,78 @@
       "collectedAt": "2026-12-02T09:48:02+09:00"
     },
     {
+      "id": "openai-a7ba952ed8",
+      "source": "OpenAI",
+      "sourceKey": "openai",
+      "sourceType": "AI 기업 블로그",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published": "2026-12-02",
+      "tag": "AI 모델",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "openai-472e764eb8",
+      "source": "OpenAI",
+      "sourceKey": "openai",
+      "sourceType": "AI 기업 블로그",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published": "2026-12-02",
+      "tag": "AI 모델",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "deepmind-5568840391",
+      "source": "Google DeepMind",
+      "sourceKey": "deepmind",
+      "sourceType": "AI 기업 블로그",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "published": "2026-12-02",
+      "tag": "리서치",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "deepmind-64c64f6e04",
+      "source": "Google DeepMind",
+      "sourceKey": "deepmind",
+      "sourceType": "AI 기업 블로그",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "published": "2026-12-02",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "hf-d477ee79a8",
+      "source": "Hugging Face",
+      "sourceKey": "hf",
+      "sourceType": "AI 기업 블로그",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "published": "2026-12-02",
+      "tag": "개발 도구",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "tldr-6d88e1a304",
+      "source": "TLDR AI",
+      "sourceKey": "tldr",
+      "sourceType": "뉴스레터",
+      "title": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+      "url": "https://tldr.tech/ai/2026-12-02",
+      "published": "2026-12-02",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
       "id": "github-f9cef35148",
       "source": "GitHub",
       "sourceKey": "github",
@@ -56,7 +251,7 @@
       "published": "2026-12-01",
       "tag": "AI 활용",
       "description": "Cherry LLM, Cherry LLM Download Free Windows x64, Cherry LLM Pro Portable Studio Setup, Cherry Llm Local AI",
-      "stars": 197,
+      "stars": 192,
       "language": "Python",
       "topics": [
         "ai",
@@ -70,6 +265,30 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
+      "id": "github-c47cd583ca",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "criptogus/juridico-open",
+      "url": "https://github.com/criptogus/juridico-open",
+      "published": "2026-12-01",
+      "tag": "개발 도구",
+      "description": "Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
+      "stars": 90,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "brazilian-law",
+        "legal-tech",
+        "mcp",
+        "python",
+        "sqlite-fts5"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
     },
     {
       "id": "hf-e093bb0035",
@@ -129,7 +348,7 @@
       "published": "2026-11-30",
       "tag": "개발 도구",
       "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-      "stars": 504,
+      "stars": 528,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -154,7 +373,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
-      "stars": 497,
+      "stars": 474,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -179,7 +398,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Applio Fp8, Applio Fp8 Windows, Applio Fp8, Applio",
-      "stars": 325,
+      "stars": 314,
       "language": "Python",
       "topics": [
         "applio",
@@ -204,7 +423,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Facefusion Fp8, Facefusion Fp8 Windows, Facefusion Fp8, FaceFusion",
-      "stars": 325,
+      "stars": 314,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -215,31 +434,6 @@
         "facefusion-portable",
         "facefusion-pro",
         "facefusion-setup"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-01T09:00:42+09:00"
-    },
-    {
-      "id": "github-30b1e52668",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "seleniumartifact/t2i-fp8",
-      "url": "https://github.com/seleniumartifact/t2i-fp8",
-      "published": "2026-11-30",
-      "tag": "AI 모델",
-      "description": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-      "stars": 283,
-      "language": "Python",
-      "topics": [
-        "comfyui",
-        "cuda",
-        "download",
-        "fp8",
-        "llm",
-        "local-ai",
-        "ollama",
-        "portable"
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-01T09:00:42+09:00"
@@ -270,6 +464,31 @@
       "collectedAt": "2026-12-01T09:00:42+09:00"
     },
     {
+      "id": "github-30b1e52668",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "seleniumartifact/t2i-fp8",
+      "url": "https://github.com/seleniumartifact/t2i-fp8",
+      "published": "2026-11-30",
+      "tag": "AI 모델",
+      "description": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
+      "stars": 276,
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "cuda",
+        "download",
+        "fp8",
+        "llm",
+        "local-ai",
+        "ollama",
+        "portable"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-01T09:00:42+09:00"
+    },
+    {
       "id": "github-abec8d355c",
       "source": "GitHub",
       "sourceKey": "github",
@@ -279,7 +498,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Swarmui Cuda, Swarmui Cuda Windows, Swarmui Cuda, SwarmUI",
-      "stars": 272,
+      "stars": 259,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -304,7 +523,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Fooocus Fp8, Fooocus Fp8 Windows, Fooocus Fp8, Fooocus",
-      "stars": 248,
+      "stars": 235,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -329,7 +548,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Gpt4All, Gpt4All Windows, Gpt4All, GPT4All",
-      "stars": 234,
+      "stars": 223,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -345,31 +564,6 @@
       "collectedAt": "2026-12-01T09:00:42+09:00"
     },
     {
-      "id": "github-ea9884009b",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "rebecca36334/upscayl-local-ai",
-      "url": "https://github.com/rebecca36334/upscayl-local-ai",
-      "published": "2026-11-30",
-      "tag": "AI 모델",
-      "description": "Upscayl Local Ai, Upscayl Local Ai Windows, Upscayl Local Ai, Upscayl",
-      "stars": 215,
-      "language": "Python",
-      "topics": [
-        "comfyui",
-        "llm",
-        "ollama",
-        "stable-diffusion",
-        "upscayl",
-        "upscayl-2026",
-        "upscayl-installer",
-        "upscayl-local-ai"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-01T09:00:42+09:00"
-    },
-    {
       "id": "github-7f0b3eff5e",
       "source": "GitHub",
       "sourceKey": "github",
@@ -379,7 +573,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "LDSR — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.4.8).",
-      "stars": 215,
+      "stars": 212,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -395,6 +589,31 @@
       "collectedAt": "2026-12-01T09:00:42+09:00"
     },
     {
+      "id": "github-ea9884009b",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "rebecca36334/upscayl-local-ai",
+      "url": "https://github.com/rebecca36334/upscayl-local-ai",
+      "published": "2026-11-30",
+      "tag": "AI 모델",
+      "description": "Upscayl Local Ai, Upscayl Local Ai Windows, Upscayl Local Ai, Upscayl",
+      "stars": 204,
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "llm",
+        "ollama",
+        "stable-diffusion",
+        "upscayl",
+        "upscayl-2026",
+        "upscayl-installer",
+        "upscayl-local-ai"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-01T09:00:42+09:00"
+    },
+    {
       "id": "github-51ee584355",
       "source": "GitHub",
       "sourceKey": "github",
@@ -404,7 +623,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Gpt2 Webui, Gpt2 Webui Windows, Gpt2 Webui, gpt2",
-      "stars": 208,
+      "stars": 203,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -429,7 +648,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Local Studio Uncensored Fp8, Uncensored Fp8, Local Studio, Uncensored Fp8",
-      "stars": 196,
+      "stars": 190,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -453,7 +672,7 @@
       "published": "2026-11-30",
       "tag": "AI 모델",
       "description": "Pinokio Local Ai, Pinokio Local Ai Windows, Pinokio Local Ai, Pinokio",
-      "stars": 193,
+      "stars": 184,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -469,6 +688,81 @@
       "collectedAt": "2026-12-02T09:48:02+09:00"
     },
     {
+      "id": "github-54a655990a",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "erikbhat76/qwen-fp8",
+      "url": "https://github.com/erikbhat76/qwen-fp8",
+      "published": "2026-11-30",
+      "tag": "AI 모델",
+      "description": "Qwen, Qwen Windows x64 Portable, Qwen Local AI WebUI FP8 CUDA Download, Qwen Fp8",
+      "stars": 179,
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "cuda",
+        "download",
+        "fp8",
+        "llm",
+        "local-ai",
+        "ollama",
+        "portable"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "github-bc9a9be776",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "xintu1314/screenbench",
+      "url": "https://github.com/xintu1314/screenbench",
+      "published": "2026-11-30",
+      "tag": "개발 도구",
+      "description": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+      "stars": 175,
+      "language": "HTML",
+      "topics": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-system",
+        "mcp",
+        "mcp-server",
+        "ui-design",
+        "vibe-coding"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
+      "id": "github-72353b781f",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "changelogopenid463/chattts-fp8",
+      "url": "https://github.com/changelogopenid463/chattts-fp8",
+      "published": "2026-11-30",
+      "tag": "AI 모델",
+      "description": "Chattts Fp8, Chattts Fp8 Windows, Chattts Fp8, ChatTTS",
+      "stars": 172,
+      "language": "Python",
+      "topics": [
+        "chattts",
+        "chattts-2026",
+        "chattts-fp8",
+        "chattts-installer",
+        "chattts-portable",
+        "chattts-pro",
+        "chattts-setup",
+        "chattts-windows"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
       "id": "github-8ec5f77fd0",
       "source": "GitHub",
       "sourceKey": "github",
@@ -478,7 +772,7 @@
       "published": "2026-11-30",
       "tag": "개발 도구",
       "description": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
-      "stars": 137,
+      "stars": 139,
       "language": "Kotlin",
       "topics": [
         "ai-agents",
@@ -494,29 +788,29 @@
       "collectedAt": "2026-12-02T09:48:02+09:00"
     },
     {
-      "id": "github-bc9a9be776",
+      "id": "github-16489c4b80",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "xintu1314/screenbench",
-      "url": "https://github.com/xintu1314/screenbench",
+      "title": "AlexjComeau/marmalade",
+      "url": "https://github.com/AlexjComeau/marmalade",
       "published": "2026-11-30",
       "tag": "개발 도구",
-      "description": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
-      "stars": 120,
-      "language": "HTML",
+      "description": "Stop paying hundreds for AEO / GEO. Open source alternative to Profound, Peec AI and Jam. Find out which brands AI recommends to your buyers.",
+      "stars": 81,
+      "language": "Python",
       "topics": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "design-system",
-        "mcp",
-        "mcp-server",
-        "ui-design",
-        "vibe-coding"
+        "aeo",
+        "agent-skills",
+        "ai-engine-optimization",
+        "ai-search",
+        "ai-search-visibility",
+        "ai-visibility",
+        "ai-visibility-tracker",
+        "ai-visibility-tracking"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-12-02T09:48:02+09:00"
+      "collectedAt": "2026-12-03T10:06:04+09:00"
     },
     {
       "id": "openai-56ed04547c",
@@ -600,7 +894,7 @@
       "published": "2026-11-29",
       "tag": "개발 도구",
       "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
-      "stars": 131,
+      "stars": 143,
       "language": "Shell",
       "topics": [
         "ai-agent",
@@ -647,7 +941,7 @@
       "published": "2026-11-28",
       "tag": "개발 도구",
       "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-      "stars": 330,
+      "stars": 373,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -672,7 +966,7 @@
       "published": "2026-11-28",
       "tag": "개발 도구",
       "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-      "stars": 223,
+      "stars": 352,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -688,6 +982,103 @@
       "collectedAt": "2026-11-29T08:50:27+09:00"
     },
     {
+      "id": "github-2fe9246a87",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "capture0x/redwitness",
+      "url": "https://github.com/capture0x/redwitness",
+      "published": "2026-11-28",
+      "tag": "개발 도구",
+      "description": "AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports.",
+      "stars": 103,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-pentesting",
+        "ai-red-teaming",
+        "ai-security",
+        "jailbreak",
+        "llm",
+        "llm-hacking",
+        "llm-security"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "github-a6437e6a0f",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "SashaMIT/24-7-ai-orchestrator",
+      "url": "https://github.com/SashaMIT/24-7-ai-orchestrator",
+      "published": "2026-11-28",
+      "tag": "개발 도구",
+      "description": "Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, templates.",
+      "stars": 75,
+      "language": "Shell",
+      "topics": [
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "homelab",
+        "local-llm",
+        "orchestration"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "github-4e7576e2fc",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "tornikeo/declaude",
+      "url": "https://github.com/tornikeo/declaude",
+      "published": "2026-11-28",
+      "tag": "개발 도구",
+      "description": "Agent skill and read-only forensic scanner to find and fix silent overrides, planted rules, hidden denials, ML sabotage, and secret leaks left behind by Claude. Run with Gemini Neon, Codex, or open models, not Claude.",
+      "stars": 73,
+      "language": "Python",
+      "topics": [
+        "agent-skill",
+        "ai-agents",
+        "claude",
+        "code-audit",
+        "codex",
+        "gemini",
+        "security"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
+      "id": "github-ff7c154c07",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "wquguru/rea-anything",
+      "url": "https://github.com/wquguru/rea-anything",
+      "published": "2026-11-28",
+      "tag": "개발 도구",
+      "description": "在线版本REA，基于DSH+REA",
+      "stars": 55,
+      "language": "Go",
+      "topics": [
+        "android",
+        "apk",
+        "binary-analysis",
+        "deepseek",
+        "ghidra",
+        "ipa",
+        "jadx",
+        "llm-agent"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
+    },
+    {
       "id": "github-91b0d57339",
       "source": "GitHub",
       "sourceKey": "github",
@@ -697,7 +1088,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 3675,
+      "stars": 4105,
       "language": "Python",
       "topics": [
         "ccpa",
@@ -722,7 +1113,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": 1661,
+      "stars": 1774,
       "language": "Rust",
       "topics": [
         "browser-extension",
@@ -747,7 +1138,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "stars": 560,
+      "stars": 752,
       "language": "TypeScript",
       "topics": [
         "agile",
@@ -772,7 +1163,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
-      "stars": 245,
+      "stars": 253,
       "language": "Go",
       "topics": [
         "ai-agents",
@@ -795,7 +1186,7 @@
       "published": "2026-11-27",
       "tag": "개발 도구",
       "description": "Real-world engineering knowledge for AI coding agents.",
-      "stars": 215,
+      "stars": 216,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1243,7 +1634,7 @@
       "published": "2026-11-26",
       "tag": "개발 도구",
       "description": "iQuji Ops — source-available desktop deployment and server monitoring for Docker Swarm and Jenkins.",
-      "stars": 97,
+      "stars": 101,
       "language": "Go",
       "topics": [
         "deployment",
@@ -1307,6 +1698,31 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-11-26T08:56:06+09:00"
+    },
+    {
+      "id": "github-79959457c5",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "Lyl101010/antigravity-codex-monitor",
+      "url": "https://github.com/Lyl101010/antigravity-codex-monitor",
+      "published": "2026-11-26",
+      "tag": "개발 도구",
+      "description": "Antigravity 原生右侧栏实时监控面板，支持本机 Codex CLI / DeepSeek Harness (DSH) 双执行器派单（进度条 / 命令 / Diff / Token，零 CDP 侵入）| Native MCP App monitor for Antigravity",
+      "stars": 59,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "codex",
+        "codex-cli",
+        "developer-tools",
+        "google-antigravity",
+        "mcp"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-03T10:06:04+09:00"
     },
     {
       "id": "github-24ebfa3a24",
