@@ -1,15 +1,40 @@
 {
-  "updatedAt": "2026-12-05T09:00:04+09:00",
-  "since": "2026-11-28",
+  "updatedAt": "2026-12-06T08:51:24+09:00",
+  "since": "2026-11-29",
   "sources": {
-    "OpenAI": "16건",
-    "Google DeepMind": "실패 (ParseError: not well-formed (invalid token): line 1, column 0)",
-    "Hugging Face": "12건",
+    "OpenAI": "17건",
+    "Google DeepMind": "2건",
+    "Hugging Face": "11건",
     "TLDR AI": "5건",
-    "GitHub": "42건"
+    "GitHub": "41건"
   },
-  "count": 331,
+  "count": 338,
   "items": [
+    {
+      "id": "github-1a32b15ab8",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "rinbayconra1977/mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "published": "2026-12-05",
+      "tag": "개발 도구",
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "stars": 958,
+      "language": null,
+      "topics": [
+        "ai-api",
+        "ai-models",
+        "api-gateway",
+        "artificial-intelligence",
+        "chatbot",
+        "claude",
+        "developer-tools",
+        "free-ai"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-05T09:00:04+09:00"
+    },
     {
       "id": "github-9e60e4b04a",
       "source": "GitHub",
@@ -20,7 +45,7 @@
       "published": "2026-12-05",
       "tag": "개발 도구",
       "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "stars": 249,
+      "stars": 939,
       "language": null,
       "topics": [
         "ai-agents",
@@ -36,29 +61,29 @@
       "collectedAt": "2026-12-05T09:00:04+09:00"
     },
     {
-      "id": "github-1a32b15ab8",
+      "id": "github-512f3f3de6",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "rinbayconra1977/mit-institute-free-ai-api",
-      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "title": "nazribenla/jastxmarket",
+      "url": "https://github.com/nazribenla/jastxmarket",
       "published": "2026-12-05",
       "tag": "개발 도구",
-      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-      "stars": 248,
-      "language": null,
+      "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
+      "stars": 198,
+      "language": "TypeScript",
       "topics": [
-        "ai-api",
-        "ai-models",
-        "api-gateway",
-        "artificial-intelligence",
-        "chatbot",
-        "claude",
-        "developer-tools",
-        "free-ai"
+        "ai-agents",
+        "algorithmic-trading",
+        "arcticdb",
+        "backtesting",
+        "jastxmarket",
+        "nautilus-trader",
+        "nextjs",
+        "noki"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-12-05T09:00:04+09:00"
+      "collectedAt": "2026-12-06T08:51:24+09:00"
     },
     {
       "id": "openai-9d20888656",
@@ -83,6 +108,18 @@
       "tag": "AI 모델",
       "status": "검수 대기",
       "collectedAt": "2026-12-05T09:00:04+09:00"
+    },
+    {
+      "id": "openai-819f28e69b",
+      "source": "OpenAI",
+      "sourceKey": "openai",
+      "sourceType": "AI 기업 블로그",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-06T08:51:24+09:00"
     },
     {
       "id": "github-850280b4ee",
@@ -144,7 +181,7 @@
       "published": "2026-12-04",
       "tag": "개발 도구",
       "description": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
-      "stars": 210,
+      "stars": 209,
       "language": null,
       "topics": [
         "ai-agents",
@@ -194,7 +231,7 @@
       "published": "2026-12-04",
       "tag": "개발 도구",
       "description": "Blender MCP, in Rust. 20x faster tool calls.",
-      "stars": 87,
+      "stars": 116,
       "language": "Rust",
       "topics": [
         "3d",
@@ -208,6 +245,56 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-05T09:00:04+09:00"
+    },
+    {
+      "id": "github-d5274db56d",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "michaelrubloff/splat-walkthrough",
+      "url": "https://github.com/michaelrubloff/splat-walkthrough",
+      "published": "2026-12-04",
+      "tag": "개발 도구",
+      "description": "Turn a Gaussian splat into video that looks filmed on a phone. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas.",
+      "stars": 70,
+      "language": "TypeScript",
+      "topics": [
+        "3d-reconstruction",
+        "3dgs",
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills",
+        "gaussian-splats",
+        "gaussian-splatting"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-06T08:51:24+09:00"
+    },
+    {
+      "id": "github-f62e36ccd7",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "pddamq/ReelFlow",
+      "url": "https://github.com/pddamq/ReelFlow",
+      "published": "2026-12-04",
+      "tag": "개발 도구",
+      "description": "Local-First AI Short-Video Studio & MCP Server — Parse, Transcribe, Deconstruct Viral Hooks, Auto-Clip Livestreams & Multi-Platform Publish (Douyin/TikTok/Bilibili/Xiaohongshu)",
+      "stars": 66,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "douyin",
+        "fastapi",
+        "ffmpeg",
+        "local-first",
+        "mcp",
+        "self-hosted",
+        "short-video"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-06T08:51:24+09:00"
     },
     {
       "id": "hf-c794660dc5",
@@ -267,7 +354,7 @@
       "published": "2026-12-03",
       "tag": "개발 도구",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 7699,
+      "stars": 9716,
       "language": "Rust",
       "topics": [
         "3d",
@@ -292,7 +379,7 @@
       "published": "2026-12-03",
       "tag": "개발 도구",
       "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
-      "stars": 213,
+      "stars": 212,
       "language": null,
       "topics": [
         "ai",
@@ -317,7 +404,7 @@
       "published": "2026-12-03",
       "tag": "개발 도구",
       "description": "Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
-      "stars": 59,
+      "stars": 121,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -331,6 +418,28 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-05T09:00:04+09:00"
+    },
+    {
+      "id": "github-de9d249ebd",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "jdjwi/personal-agent",
+      "url": "https://github.com/jdjwi/personal-agent",
+      "published": "2026-12-03",
+      "tag": "개발 도구",
+      "description": "Self-hosted personal/team AI agent for chat apps (KakaoTalk first), built on Claude",
+      "stars": 64,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "kakaotalk",
+        "mcp",
+        "self-hosted"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-06T08:51:24+09:00"
     },
     {
       "id": "github-5f1a8d7f18",
@@ -363,18 +472,18 @@
       "url": "https://github.com/svetlovtech/capsa",
       "published": "2026-12-03",
       "tag": "개발 도구",
-      "description": "Encrypted memory and knowledge base for AI agents: OKF markdown bundles in PostgreSQL with pgvector, served over MCP.",
-      "stars": 45,
+      "description": "Memory and knowledge base for AI agents: OKF markdown bundles on one HelixDB server, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. Self-hosted: one binary, one server, plaintext, Apache-2.0.",
+      "stars": 46,
       "language": "Go",
       "topics": [
         "agent-memory",
         "ai-agents",
+        "bm25",
         "claude-code",
         "embeddings",
-        "encrypted-at-rest",
-        "encryption",
         "go",
-        "golang"
+        "golang",
+        "helixdb"
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-04T10:21:41+09:00"
@@ -497,7 +606,7 @@
       "published": "2026-12-02",
       "tag": "개발 도구",
       "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
-      "stars": 355,
+      "stars": 384,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -521,15 +630,17 @@
       "url": "https://github.com/NandhaKishorM/sthiti",
       "published": "2026-12-02",
       "tag": "AI 모델",
-      "description": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
-      "stars": 131,
+      "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+      "stars": 151,
       "language": "Python",
       "topics": [
         "ai-safety",
         "continual-learning",
         "interpretability",
+        "knowledge-editing",
         "llm",
-        "machine-learning"
+        "machine-learning",
+        "python-package"
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-04T10:21:41+09:00"
@@ -544,7 +655,7 @@
       "published": "2026-12-02",
       "tag": "개발 도구",
       "description": "Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding",
-      "stars": 66,
+      "stars": 83,
       "language": "JavaScript",
       "topics": [
         "agent",
@@ -610,6 +721,27 @@
       "collectedAt": "2026-12-04T10:21:41+09:00"
     },
     {
+      "id": "github-4138f7870c",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "vladduucckk/shadow-agent",
+      "url": "https://github.com/vladduucckk/shadow-agent",
+      "published": "2026-12-02",
+      "tag": "개발 도구",
+      "description": "Shadow-mode comparison for AI agents: run a candidate preset beside production without side effects and diff how they decide.",
+      "stars": 39,
+      "language": "Python",
+      "topics": [
+        "llm",
+        "llm-agents",
+        "llm-evaluation",
+        "llm-tools"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-04T10:21:41+09:00"
+    },
+    {
       "id": "github-bae37bcaed",
       "source": "GitHub",
       "sourceKey": "github",
@@ -632,25 +764,27 @@
       "collectedAt": "2026-12-04T10:21:41+09:00"
     },
     {
-      "id": "github-4138f7870c",
+      "id": "github-79d0cae836",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "vladduucckk/shadow-agent",
-      "url": "https://github.com/vladduucckk/shadow-agent",
+      "title": "Morrowmake/fitq",
+      "url": "https://github.com/Morrowmake/fitq",
       "published": "2026-12-02",
       "tag": "개발 도구",
-      "description": "Shadow-mode comparison for AI agents: run a candidate preset beside production without side effects and diff how they decide.",
+      "description": "FITQ (Fewest-Instruction Trellis Quantization) — open format specification, C99/Python reference decoders, and conformance vectors",
       "stars": 38,
       "language": "Python",
       "topics": [
+        "fitq",
+        "inference",
+        "int8",
         "llm",
-        "llm-agents",
-        "llm-evaluation",
-        "llm-tools"
+        "quantization",
+        "trellis-quantization"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-12-04T10:21:41+09:00"
+      "collectedAt": "2026-12-06T08:51:24+09:00"
     },
     {
       "id": "openai-574d73863e",
@@ -806,7 +940,7 @@
       "published": "2026-12-01",
       "tag": "AI 모델",
       "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "stars": 373,
+      "stars": 436,
       "language": "Jupyter Notebook",
       "topics": [
         "chinese",
@@ -831,7 +965,7 @@
       "published": "2026-12-01",
       "tag": "AI 모델",
       "description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
-      "stars": 195,
+      "stars": 205,
       "language": "Python",
       "topics": [
         "apple-silicon",
@@ -881,7 +1015,7 @@
       "published": "2026-12-01",
       "tag": "개발 도구",
       "description": "A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough.",
-      "stars": 140,
+      "stars": 141,
       "language": null,
       "topics": [
         "aec",
@@ -906,7 +1040,7 @@
       "published": "2026-12-01",
       "tag": "개발 도구",
       "description": "Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
-      "stars": 118,
+      "stars": 123,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -930,7 +1064,7 @@
       "published": "2026-12-01",
       "tag": "개발 도구",
       "description": "Shape raw footage into polished stories with an AI-driven visual workflow",
-      "stars": 115,
+      "stars": 121,
       "language": "HTML",
       "topics": [
         "ai-agents",
@@ -955,7 +1089,7 @@
       "published": "2026-12-01",
       "tag": "개발 도구",
       "description": "AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
-      "stars": 113,
+      "stars": 121,
       "language": "HTML",
       "topics": [
         "ai",
@@ -980,7 +1114,7 @@
       "published": "2026-12-01",
       "tag": "개발 도구",
       "description": "DeepSeek Chat Client: Unified Super Client for DeepSeek API and EasyJailbreak Backends with Harness",
-      "stars": 113,
+      "stars": 120,
       "language": "HTML",
       "topics": [
         "deepseek",
@@ -996,6 +1130,31 @@
       "collectedAt": "2026-12-05T09:00:04+09:00"
     },
     {
+      "id": "github-e4bfa1bfff",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "Dayaalamfarab1/open-higgsfield-ai-generator",
+      "url": "https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator",
+      "published": "2026-12-01",
+      "tag": "개발 도구",
+      "description": "Open Higgsfield AI Generator: Unified AI Image and Video Creation",
+      "stars": 119,
+      "language": "HTML",
+      "topics": [
+        "creative-tools",
+        "freepik",
+        "gemini",
+        "generative-ai",
+        "higgsfield",
+        "higgsfield-ai",
+        "higgsfield-alternative",
+        "kling-ai"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-05T09:00:04+09:00"
+    },
+    {
       "id": "github-dd71a3eaa8",
       "source": "GitHub",
       "sourceKey": "github",
@@ -1005,7 +1164,7 @@
       "published": "2026-12-01",
       "tag": "개발 도구",
       "description": "Stable Diffusion Guide: A Well-Researched, Honest, and Explored Overview",
-      "stars": 112,
+      "stars": 118,
       "language": "HTML",
       "topics": [
         "ai-art",
@@ -1021,26 +1180,26 @@
       "collectedAt": "2026-12-05T09:00:04+09:00"
     },
     {
-      "id": "github-e4bfa1bfff",
+      "id": "github-9a1b4465a8",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "Dayaalamfarab1/open-higgsfield-ai-generator",
-      "url": "https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator",
+      "title": "Horace-Maxwell/factpack",
+      "url": "https://github.com/Horace-Maxwell/factpack",
       "published": "2026-12-01",
       "tag": "개발 도구",
-      "description": "Open Higgsfield AI Generator: Unified AI Image and Video Creation",
-      "stars": 110,
-      "language": "HTML",
+      "description": "📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手",
+      "stars": 57,
+      "language": "Python",
       "topics": [
-        "creative-tools",
-        "freepik",
-        "gemini",
-        "generative-ai",
-        "higgsfield",
-        "higgsfield-ai",
-        "higgsfield-alternative",
-        "kling-ai"
+        "agent-skills",
+        "ai",
+        "ai-agent",
+        "ai-news",
+        "briefing",
+        "claude-code",
+        "daily-digest",
+        "deepseek"
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-05T09:00:04+09:00"
@@ -1071,31 +1230,6 @@
       "collectedAt": "2026-12-04T10:21:41+09:00"
     },
     {
-      "id": "github-9a1b4465a8",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "Horace-Maxwell/factpack",
-      "url": "https://github.com/Horace-Maxwell/factpack",
-      "published": "2026-12-01",
-      "tag": "개발 도구",
-      "description": "📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手",
-      "stars": 40,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "ai-agent",
-        "ai-news",
-        "briefing",
-        "claude-code",
-        "daily-digest",
-        "deepseek"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-05T09:00:04+09:00"
-    },
-    {
       "id": "github-5374cb6ebd",
       "source": "GitHub",
       "sourceKey": "github",
@@ -1105,7 +1239,7 @@
       "published": "2026-12-01",
       "tag": "개발 도구",
       "description": "Three strikes and you're fired: the AI software agency that holds every agent accountable. 749 specialists, 2,071 self-tested skills, 132 security rules, 15 AI tools, free-AI failover, live dashboard and desktop app. Ships a secure project daily. Zero keys in the repo.",
-      "stars": 39,
+      "stars": 43,
       "language": "Python",
       "topics": [
         "agent-accountability",
@@ -1177,8 +1311,8 @@
       "url": "https://github.com/mocasus/unprompted",
       "published": "2026-11-30",
       "tag": "개발 도구",
-      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-      "stars": 650,
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+      "stars": 679,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -1344,6 +1478,31 @@
       "collectedAt": "2026-12-01T09:00:42+09:00"
     },
     {
+      "id": "github-bc9a9be776",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "xintu1314/screenbench",
+      "url": "https://github.com/xintu1314/screenbench",
+      "published": "2026-11-30",
+      "tag": "개발 도구",
+      "description": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+      "stars": 250,
+      "language": "HTML",
+      "topics": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-system",
+        "mcp",
+        "mcp-server",
+        "ui-design",
+        "vibe-coding"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-02T09:48:02+09:00"
+    },
+    {
       "id": "github-145e53a677",
       "source": "GitHub",
       "sourceKey": "github",
@@ -1367,31 +1526,6 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-01T09:00:42+09:00"
-    },
-    {
-      "id": "github-bc9a9be776",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "xintu1314/screenbench",
-      "url": "https://github.com/xintu1314/screenbench",
-      "published": "2026-11-30",
-      "tag": "개발 도구",
-      "description": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
-      "stars": 232,
-      "language": "HTML",
-      "topics": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "design-system",
-        "mcp",
-        "mcp-server",
-        "ui-design",
-        "vibe-coding"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-02T09:48:02+09:00"
     },
     {
       "id": "github-db9d7ae60e",
@@ -1627,7 +1761,7 @@
       "published": "2026-11-30",
       "tag": "개발 도구",
       "description": "Stop paying hundreds for AEO / GEO. Open source alternative to Profound, Peec AI and Jam. Find out which brands AI recommends to your buyers.",
-      "stars": 91,
+      "stars": 92,
       "language": "Python",
       "topics": [
         "aeo",
@@ -1643,6 +1777,31 @@
       "collectedAt": "2026-12-03T10:06:04+09:00"
     },
     {
+      "id": "github-3e325b010c",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "guluguludog0-commits/officepals",
+      "url": "https://github.com/guluguludog0-commits/officepals",
+      "published": "2026-11-30",
+      "tag": "개발 도구",
+      "description": "See at a glance what every AI coding agent is doing — a cozy 3D office for Claude Code and Codex sessions.",
+      "stars": 81,
+      "language": "HTML",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "hooks",
+        "threejs",
+        "visualization"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-06T08:51:24+09:00"
+    },
+    {
       "id": "github-f1278ffd02",
       "source": "GitHub",
       "sourceKey": "github",
@@ -1652,7 +1811,7 @@
       "published": "2026-11-30",
       "tag": "개발 도구",
       "description": "Lean 4 formally verified UI framework, compiler, 54-tool MCP & ACP v2 agentic platform, and 2D/3D visual docking IDE for Views and ViewModels.",
-      "stars": 58,
+      "stars": 62,
       "language": "TypeScript",
       "topics": [
         "3d-visualization",
@@ -1677,7 +1836,7 @@
       "published": "2026-11-30",
       "tag": "개발 도구",
       "description": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
-      "stars": 50,
+      "stars": 60,
       "language": "Rust",
       "topics": [
         "ai",
@@ -1849,7 +2008,7 @@
       "published": "2026-11-29",
       "tag": "개발 도구",
       "description": "Local OpenAI Codex MCP server & live MCP App monitor for Google Antigravity Orchestrator",
-      "stars": 77,
+      "stars": 85,
       "language": "Python",
       "topics": [
         "antigravity",
