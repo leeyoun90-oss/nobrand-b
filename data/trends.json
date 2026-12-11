@@ -1,15 +1,124 @@
 {
-  "updatedAt": "2026-12-10T20:16:34+09:00",
-  "since": "2026-12-03",
+  "updatedAt": "2026-12-11T21:00:21+09:00",
+  "since": "2026-12-04",
   "sources": {
-    "OpenAI": "14건",
-    "Google DeepMind": "1건",
-    "Hugging Face": "10건",
+    "OpenAI": "13건",
+    "Google DeepMind": "3건",
+    "Hugging Face": "14건",
     "TLDR AI": "5건",
-    "GitHub": "45건"
+    "GitHub": "47건"
   },
-  "count": 407,
+  "count": 430,
   "items": [
+    {
+      "id": "github-34d40a7d42",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "published": "2026-12-11",
+      "tag": "개발 도구",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": 3184,
+      "language": "Python",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "openai-6038bf24f1",
+      "source": "OpenAI",
+      "sourceKey": "openai",
+      "sourceType": "AI 기업 블로그",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published": "2026-12-11",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "deepmind-1bfd07aab8",
+      "source": "Google DeepMind",
+      "sourceKey": "deepmind",
+      "sourceType": "AI 기업 블로그",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "published": "2026-12-11",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "hf-347d71f1c4",
+      "source": "Hugging Face",
+      "sourceKey": "hf",
+      "sourceType": "AI 기업 블로그",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "published": "2026-12-11",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "hf-d144f5d457",
+      "source": "Hugging Face",
+      "sourceKey": "hf",
+      "sourceType": "AI 기업 블로그",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "published": "2026-12-11",
+      "tag": "AI 모델",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "hf-cf110853a2",
+      "source": "Hugging Face",
+      "sourceKey": "hf",
+      "sourceType": "AI 기업 블로그",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "published": "2026-12-11",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "github-42fdbdb8a4",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "warpdotdev/open-factory-spec",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "published": "2026-12-10",
+      "tag": "개발 도구",
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "stars": 392,
+      "language": null,
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "coding-agents",
+        "developer-tools",
+        "factories-as-code",
+        "open-specification",
+        "software-factory"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
     {
       "id": "github-b165004f6c",
       "source": "GitHub",
@@ -94,6 +203,127 @@
       "tag": "개발 도구",
       "status": "검수 대기",
       "collectedAt": "2026-12-10T20:16:34+09:00"
+    },
+    {
+      "id": "openai-26704865ba",
+      "source": "OpenAI",
+      "sourceKey": "openai",
+      "sourceType": "AI 기업 블로그",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "published": "2026-12-10",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "openai-869e6acd58",
+      "source": "OpenAI",
+      "sourceKey": "openai",
+      "sourceType": "AI 기업 블로그",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "published": "2026-12-10",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "openai-f21ee4ef23",
+      "source": "OpenAI",
+      "sourceKey": "openai",
+      "sourceType": "AI 기업 블로그",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published": "2026-12-10",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "deepmind-59e896b56e",
+      "source": "Google DeepMind",
+      "sourceKey": "deepmind",
+      "sourceType": "AI 기업 블로그",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "published": "2026-12-10",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "hf-349bca1a08",
+      "source": "Hugging Face",
+      "sourceKey": "hf",
+      "sourceType": "AI 기업 블로그",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "published": "2026-12-10",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "hf-f213d469e5",
+      "source": "Hugging Face",
+      "sourceKey": "hf",
+      "sourceType": "AI 기업 블로그",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "published": "2026-12-10",
+      "tag": "AI 모델",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "hf-3b535143f8",
+      "source": "Hugging Face",
+      "sourceKey": "hf",
+      "sourceType": "AI 기업 블로그",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "published": "2026-12-10",
+      "tag": "리서치",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "tldr-4918f150cb",
+      "source": "TLDR AI",
+      "sourceKey": "tldr",
+      "sourceType": "뉴스레터",
+      "title": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
+      "url": "https://tldr.tech/ai/2026-12-10",
+      "published": "2026-12-10",
+      "tag": "개발 도구",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "github-671194c990",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "AFangTeam/TriBody-Agents",
+      "url": "https://github.com/AFangTeam/TriBody-Agents",
+      "published": "2026-12-09",
+      "tag": "개발 도구",
+      "description": "免系统权限的三体多 Agent 协同网页监工台（PWA）与 3D 星盘视觉系统。Zero-permission three-body multi-agent cockpit & 3D orbital HUD.",
+      "stars": 128,
+      "language": "Python",
+      "topics": [
+        "3d-visualization",
+        "ai-agents",
+        "claude",
+        "cockpit",
+        "codex",
+        "developer-tools",
+        "gemini",
+        "multi-agent"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
     },
     {
       "id": "github-de1cf3a6b0",
@@ -305,7 +535,7 @@
       "published": "2026-12-09",
       "tag": "개발 도구",
       "description": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
-      "stars": 86,
+      "stars": 91,
       "language": "Go",
       "topics": [
         "ai-agents",
@@ -415,7 +645,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": 620,
+      "stars": 781,
       "language": "Rust",
       "topics": [
         "ai",
@@ -440,7 +670,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
-      "stars": 230,
+      "stars": 235,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -464,7 +694,7 @@
       "published": "2026-12-08",
       "tag": "AI 활용",
       "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-      "stars": 127,
+      "stars": 209,
       "language": "Swift",
       "topics": [
         "apple-silicon",
@@ -480,6 +710,54 @@
       "collectedAt": "2026-12-10T20:16:34+09:00"
     },
     {
+      "id": "github-f5a65b23c3",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "bubugx/lumo",
+      "url": "https://github.com/bubugx/lumo",
+      "published": "2026-12-08",
+      "tag": "개발 도구",
+      "description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+      "stars": 163,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "desktop-app",
+        "local-first",
+        "mcp",
+        "tauri"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "github-b6a50253ce",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "EH-bitcoin/true-story-video",
+      "url": "https://github.com/EH-bitcoin/true-story-video",
+      "published": "2026-12-08",
+      "tag": "개발 도구",
+      "description": "An agent skill for turning primary sources into short documentaries. Includes a playable example and a local FFmpeg reviewer.",
+      "stars": 156,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "documentary",
+        "fact-checking",
+        "ffmpeg",
+        "storytelling",
+        "video-editing"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
       "id": "github-5288e6aa67",
       "source": "GitHub",
       "sourceKey": "github",
@@ -489,7 +767,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "反重力Chrome轻量化自动化插件 · Zero-dependency (<1MB), zero-debugger MV3 local MCP with ultra-low token workflows, 3-tab cap, background mode, allowlist/denylist & payment guard",
-      "stars": 122,
+      "stars": 123,
       "language": "JavaScript",
       "topics": [
         "antigravity",
@@ -524,6 +802,56 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-09T16:39:59+09:00"
+    },
+    {
+      "id": "github-6971a72df9",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "Mr-Skeleton-Max/Ledger",
+      "url": "https://github.com/Mr-Skeleton-Max/Ledger",
+      "published": "2026-12-08",
+      "tag": "AI 모델",
+      "description": "Ledger: Sublinear KV-Cache Attention via Token Last Occurrences",
+      "stars": 59,
+      "language": "Python",
+      "topics": [
+        "attention-mechanism",
+        "kv-cache",
+        "large-language-models",
+        "length-extrapolation",
+        "long-context",
+        "machine-learning",
+        "sparse-attention",
+        "transformer"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "github-fc40888104",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "MultipleAIModels/multimodels-python-script",
+      "url": "https://github.com/MultipleAIModels/multimodels-python-script",
+      "published": "2026-12-08",
+      "tag": "개발 도구",
+      "description": "AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API.",
+      "stars": 38,
+      "language": null,
+      "topics": [
+        "abliterated-models",
+        "ai",
+        "ai-agents",
+        "ai-api",
+        "ai-gateway",
+        "ai-inference",
+        "api",
+        "developer-tools"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
     },
     {
       "id": "openai-cc87b25e86",
@@ -595,7 +923,7 @@
       "published": "2026-12-07",
       "tag": "개발 도구",
       "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "stars": 1422,
+      "stars": 1431,
       "language": null,
       "topics": [
         "3d-modeling",
@@ -620,7 +948,7 @@
       "published": "2026-12-07",
       "tag": "개발 도구",
       "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "stars": 714,
+      "stars": 715,
       "language": null,
       "topics": [
         "3d-modeling",
@@ -670,7 +998,7 @@
       "published": "2026-12-07",
       "tag": "AI 활용",
       "description": "True 1x native pixel-art and transparent RGBA sprite generation on FLUX.2-klein-4B (CUDA & Apple Silicon MLX)",
-      "stars": 98,
+      "stars": 101,
       "language": "Python",
       "topics": [
         "ai-pixel-art",
@@ -695,8 +1023,8 @@
       "published": "2026-12-07",
       "tag": "개발 도구",
       "description": "Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa",
-      "stars": 92,
-      "language": "HTML",
+      "stars": 99,
+      "language": "Astro",
       "topics": [
         "agents",
         "ai-engineering",
@@ -718,7 +1046,7 @@
       "published": "2026-12-07",
       "tag": "개발 도구",
       "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-      "stars": 80,
+      "stars": 94,
       "language": "TypeScript",
       "topics": [
         "agent-memory",
@@ -815,7 +1143,7 @@
       "published": "2026-12-06",
       "tag": "개발 도구",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 5528,
+      "stars": 6064,
       "language": "JavaScript",
       "topics": [
         "agentic-ai",
@@ -831,28 +1159,6 @@
       "collectedAt": "2026-12-07T08:53:20+09:00"
     },
     {
-      "id": "github-e95a8f5030",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "d3xvn/pawn",
-      "url": "https://github.com/d3xvn/pawn",
-      "published": "2026-12-06",
-      "tag": "리서치",
-      "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-      "stars": 355,
-      "language": "Python",
-      "topics": [
-        "ai",
-        "chess",
-        "chess-engine",
-        "llm",
-        "transformers"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-07T08:53:20+09:00"
-    },
-    {
       "id": "github-1741f50e6b",
       "source": "GitHub",
       "sourceKey": "github",
@@ -862,7 +1168,7 @@
       "published": "2026-12-06",
       "tag": "개발 도구",
       "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
-      "stars": 304,
+      "stars": 369,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -878,6 +1184,28 @@
       "collectedAt": "2026-12-09T16:39:59+09:00"
     },
     {
+      "id": "github-e95a8f5030",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "d3xvn/pawn",
+      "url": "https://github.com/d3xvn/pawn",
+      "published": "2026-12-06",
+      "tag": "리서치",
+      "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+      "stars": 361,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "chess",
+        "chess-engine",
+        "llm",
+        "transformers"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-07T08:53:20+09:00"
+    },
+    {
       "id": "github-4cf5b582a4",
       "source": "GitHub",
       "sourceKey": "github",
@@ -887,7 +1215,7 @@
       "published": "2026-12-06",
       "tag": "개발 도구",
       "description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
-      "stars": 169,
+      "stars": 173,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -912,7 +1240,7 @@
       "published": "2026-12-06",
       "tag": "개발 도구",
       "description": "한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다. Claude 스킬, ChatGPT·Gemini·MCP 지원",
-      "stars": 130,
+      "stars": 133,
       "language": "Python",
       "topics": [
         "claude",
@@ -951,6 +1279,31 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-09T16:39:59+09:00"
+    },
+    {
+      "id": "github-3462c9f267",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "clipy-recorder/video-to-markdown",
+      "url": "https://github.com/clipy-recorder/video-to-markdown",
+      "published": "2026-12-06",
+      "tag": "개발 도구",
+      "description": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+      "stars": 40,
+      "language": "Shell",
+      "topics": [
+        "ai-agents",
+        "arec",
+        "claude-code",
+        "cli",
+        "clipy",
+        "codex",
+        "cursor",
+        "documentation"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
     },
     {
       "id": "github-9e60e4b04a",
@@ -1012,7 +1365,7 @@
       "published": "2026-12-05",
       "tag": "개발 도구",
       "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "stars": 766,
+      "stars": 933,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -1061,7 +1414,7 @@
       "published": "2026-12-05",
       "tag": "개발 도구",
       "description": "Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
-      "stars": 196,
+      "stars": 201,
       "language": "Python",
       "topics": [
         "desktop-commander",
@@ -1083,7 +1436,7 @@
       "published": "2026-12-05",
       "tag": "개발 도구",
       "description": "Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server, CLI, and Agent Skill",
-      "stars": 129,
+      "stars": 133,
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -1096,6 +1449,31 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-10T20:16:34+09:00"
+    },
+    {
+      "id": "github-68b6b766d5",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "Fanzy27/AnywhereAI",
+      "url": "https://github.com/Fanzy27/AnywhereAI",
+      "published": "2026-12-05",
+      "tag": "개발 도구",
+      "description": "Self-hosted personal AI workspace — coordinate Claude Code, Codex & 28+ local/SSH coding agents, live Markdown vault, and proactive inbox across desktop, web & mobile.",
+      "stars": 84,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "electron",
+        "local-first",
+        "markdown",
+        "mcp",
+        "personal-ai"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
     },
     {
       "id": "github-fa2c9f5423",
@@ -1193,7 +1571,7 @@
       "published": "2026-12-04",
       "tag": "AI 활용",
       "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "stars": 795,
+      "stars": 823,
       "language": "Typst",
       "topics": [
         "ai",
@@ -1217,7 +1595,7 @@
       "published": "2026-12-04",
       "tag": "개발 도구",
       "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
-      "stars": 250,
+      "stars": 261,
       "language": "JavaScript",
       "topics": [
         "ai-agent",
@@ -1241,8 +1619,8 @@
       "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
       "published": "2026-12-04",
       "tag": "개발 도구",
-      "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
-      "stars": 237,
+      "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.",
+      "stars": 258,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1250,9 +1628,9 @@
         "cinematic",
         "claude",
         "codex",
+        "creative-coding",
         "glsl",
-        "post-processing",
-        "threejs"
+        "post-processing"
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-09T16:39:59+09:00"
@@ -1267,7 +1645,7 @@
       "published": "2026-12-04",
       "tag": "개발 도구",
       "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
-      "stars": 209,
+      "stars": 210,
       "language": null,
       "topics": [
         "ai-gateway",
@@ -1342,7 +1720,7 @@
       "published": "2026-12-04",
       "tag": "개발 도구",
       "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
-      "stars": 200,
+      "stars": 199,
       "language": null,
       "topics": [
         "ai-agent",
@@ -1456,6 +1834,31 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-07T08:53:20+09:00"
+    },
+    {
+      "id": "github-f434172d3f",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "BinCVER/nostos",
+      "url": "https://github.com/BinCVER/nostos",
+      "published": "2026-12-04",
+      "tag": "AI 모델",
+      "description": "Interactive AI world model with persistent 3D scene memory — explore, leave, and return to a consistent world while actors keep moving (Open Weights + Windows 11 single-GPU playable app)",
+      "stars": 37,
+      "language": null,
+      "topics": [
+        "3d-vision",
+        "computer-vision",
+        "diffusion-models",
+        "game-engine",
+        "generative-ai",
+        "huggingface",
+        "interactive-video",
+        "pytorch"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
     },
     {
       "id": "hf-c794660dc5",
