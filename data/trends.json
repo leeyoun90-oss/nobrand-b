@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-12T21:19:03+09:00",
-  "since": "2026-12-05",
+  "updatedAt": "2026-12-13T18:59:00+09:00",
+  "since": "2026-12-06",
   "sources": {
-    "OpenAI": "14건",
-    "Google DeepMind": "4건",
-    "Hugging Face": "14건",
+    "OpenAI": "12건",
+    "Google DeepMind": "실패 (ParseError: not well-formed (invalid token): line 1, column 0)",
+    "Hugging Face": "13건",
     "TLDR AI": "5건",
-    "GitHub": "48건"
+    "GitHub": "49건"
   },
-  "count": 445,
+  "count": 452,
   "items": [
     {
       "id": "github-c67584a4b2",
@@ -20,7 +20,7 @@
       "published": "2026-12-12",
       "tag": "개발 도구",
       "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-      "stars": 588,
+      "stars": 931,
       "language": "Python",
       "topics": [
         "ai-trading",
@@ -36,6 +36,31 @@
       "collectedAt": "2026-12-12T21:19:03+09:00"
     },
     {
+      "id": "github-151b4374c1",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "published": "2026-12-12",
+      "tag": "개발 도구",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "stars": 605,
+      "language": "Python",
+      "topics": [
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "geminidock",
+        "macos"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-12T21:19:03+09:00"
+    },
+    {
       "id": "github-8d4ae5fb12",
       "source": "GitHub",
       "sourceKey": "github",
@@ -45,8 +70,8 @@
       "published": "2026-12-12",
       "tag": "개발 도구",
       "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
-      "stars": 223,
-      "language": null,
+      "stars": 224,
+      "language": "CMake",
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -61,29 +86,29 @@
       "collectedAt": "2026-12-12T21:19:03+09:00"
     },
     {
-      "id": "github-151b4374c1",
+      "id": "github-d409900e09",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "hejingzhouai/geminidock",
-      "url": "https://github.com/hejingzhouai/geminidock",
+      "title": "blsssdsavip/ai-trading-desk",
+      "url": "https://github.com/blsssdsavip/ai-trading-desk",
       "published": "2026-12-12",
       "tag": "개발 도구",
-      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-      "stars": 161,
+      "description": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
+      "stars": 90,
       "language": "Python",
       "topics": [
-        "ai-coding",
-        "antigravity",
+        "ai-agents",
+        "ai-trading",
+        "algorithmic-trading",
+        "awesome-list",
         "claude-code",
         "codex",
-        "cursor",
-        "gemini",
-        "geminidock",
-        "macos"
+        "crypto-trading",
+        "gemini-cli"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-12-12T21:19:03+09:00"
+      "collectedAt": "2026-12-13T18:59:00+09:00"
     },
     {
       "id": "openai-a0beaac744",
@@ -107,7 +132,7 @@
       "published": "2026-12-11",
       "tag": "개발 도구",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 5458,
+      "stars": 5989,
       "language": "Python",
       "topics": [
         "abliterated",
@@ -121,6 +146,54 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "github-4aa2d0c27d",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "51bodila/jailbreak-ai",
+      "url": "https://github.com/51bodila/jailbreak-ai",
+      "published": "2026-12-11",
+      "tag": "AI 모델",
+      "description": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+      "stars": 238,
+      "language": "Python",
+      "topics": [
+        "abliteration",
+        "gguf",
+        "heretic",
+        "llm",
+        "mlx",
+        "ollama"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-13T18:59:00+09:00"
+    },
+    {
+      "id": "github-0e2b4dd20c",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "priyankavergadia/fde-cookbook",
+      "url": "https://github.com/priyankavergadia/fde-cookbook",
+      "published": "2026-12-11",
+      "tag": "개발 도구",
+      "description": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+      "stars": 90,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai-agents",
+        "ai-engineer",
+        "ai-engineering",
+        "career",
+        "claude",
+        "cookbook",
+        "evals"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-13T18:59:00+09:00"
     },
     {
       "id": "openai-6038bf24f1",
@@ -240,7 +313,7 @@
       "published": "2026-12-10",
       "tag": "개발 도구",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-      "stars": 892,
+      "stars": 1141,
       "language": null,
       "topics": [
         "agentic-ai",
@@ -313,7 +386,7 @@
       "published": "2026-12-10",
       "tag": "개발 도구",
       "description": "Coding2Anything: a survey of code as an interface for generation and control across seven application domains.",
-      "stars": 35,
+      "stars": 41,
       "language": "HTML",
       "topics": [
         "code-generation",
@@ -490,7 +563,7 @@
       "published": "2026-12-09",
       "tag": "개발 도구",
       "description": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
-      "stars": 187,
+      "stars": 210,
       "language": "Python",
       "topics": [
         "3d-visualization",
@@ -715,7 +788,7 @@
       "published": "2026-12-09",
       "tag": "개발 도구",
       "description": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
-      "stars": 91,
+      "stars": 99,
       "language": "Go",
       "topics": [
         "ai-agents",
@@ -825,7 +898,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": 1009,
+      "stars": 1117,
       "language": "Rust",
       "topics": [
         "ai",
@@ -850,7 +923,7 @@
       "published": "2026-12-08",
       "tag": "AI 활용",
       "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-      "stars": 313,
+      "stars": 364,
       "language": "Swift",
       "topics": [
         "apple-silicon",
@@ -875,7 +948,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
-      "stars": 245,
+      "stars": 252,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -899,8 +972,8 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
-      "stars": 194,
-      "language": "Rust",
+      "stars": 237,
+      "language": "TypeScript",
       "topics": [
         "ai-agents",
         "claude-code",
@@ -923,7 +996,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "An agent skill for turning primary sources into short documentaries. Includes a playable example and a local FFmpeg reviewer.",
-      "stars": 164,
+      "stars": 175,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -972,7 +1045,7 @@
       "published": "2026-12-08",
       "tag": "AI 활용",
       "description": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
-      "stars": 119,
+      "stars": 127,
       "language": "Java",
       "topics": [
         "adreno",
@@ -983,6 +1056,31 @@
         "offline-ai",
         "on-device-ai",
         "qwen"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-12T21:19:03+09:00"
+    },
+    {
+      "id": "github-cd12b3aec2",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "adam0307a/freemux",
+      "url": "https://github.com/adam0307a/freemux",
+      "published": "2026-12-08",
+      "tag": "개발 도구",
+      "description": "Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple & medium tasks to OpenCode, Kilo, Gemini CLI, Claude & Codex via one Rust MCP server, CLI & TUI.",
+      "stars": 111,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "claude-desktop",
+        "codex",
+        "gemini-cli",
+        "kilocode",
+        "mcp",
+        "mcp-server",
+        "opencode"
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-12T21:19:03+09:00"
@@ -1007,31 +1105,6 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-09T16:39:59+09:00"
-    },
-    {
-      "id": "github-cd12b3aec2",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "adam0307a/freemux",
-      "url": "https://github.com/adam0307a/freemux",
-      "published": "2026-12-08",
-      "tag": "개발 도구",
-      "description": "Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple & medium tasks to OpenCode, Kilo, Gemini CLI, Claude & Codex via one Rust MCP server, CLI & TUI.",
-      "stars": 94,
-      "language": "Rust",
-      "topics": [
-        "ai-agents",
-        "claude-desktop",
-        "codex",
-        "gemini-cli",
-        "kilocode",
-        "mcp",
-        "mcp-server",
-        "opencode"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-12T21:19:03+09:00"
     },
     {
       "id": "github-62fd9dc267",
@@ -1068,7 +1141,7 @@
       "published": "2026-12-08",
       "tag": "AI 모델",
       "description": "Ledger: Sublinear KV-Cache Attention via Token Last Occurrences",
-      "stars": 76,
+      "stars": 83,
       "language": "Python",
       "topics": [
         "attention-mechanism",
@@ -1093,7 +1166,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "AblitModels is a unified AI API platform providing access to multiple AI models, including uncensored and abliterated LLMs. Built for developers, it simplifies model integration through a single API for AI applications, agents, and custom workflows.",
-      "stars": 48,
+      "stars": 59,
       "language": "Shell",
       "topics": [
         "abliterated-models",
@@ -1118,7 +1191,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API.",
-      "stars": 47,
+      "stars": 58,
       "language": null,
       "topics": [
         "abliterated-models",
@@ -1132,6 +1205,31 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-11T21:00:21+09:00"
+    },
+    {
+      "id": "github-18a07ebdfb",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "Zonghang-FU/Meeting-Me",
+      "url": "https://github.com/Zonghang-FU/Meeting-Me",
+      "published": "2026-12-08",
+      "tag": "AI 모델",
+      "description": "Tiny native macOS Swift AI meeting assistant & free Cluely alternative — near-human local real-time bilingual translation, GPU transcription, local Micro-RAG & live web-search Q&A.",
+      "stars": 34,
+      "language": "Swift",
+      "topics": [
+        "ai-meeting-assistant",
+        "apple-silicon",
+        "bilingual-subtitles",
+        "cluely-alternative",
+        "live-translation",
+        "local-rag",
+        "macos",
+        "meeting-assistant"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-13T18:59:00+09:00"
     },
     {
       "id": "openai-cc87b25e86",
@@ -1203,7 +1301,7 @@
       "published": "2026-12-07",
       "tag": "개발 도구",
       "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "stars": 1435,
+      "stars": 1438,
       "language": null,
       "topics": [
         "3d-modeling",
@@ -1278,7 +1376,7 @@
       "published": "2026-12-07",
       "tag": "개발 도구",
       "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-      "stars": 117,
+      "stars": 159,
       "language": "TypeScript",
       "topics": [
         "agent-memory",
@@ -1303,7 +1401,7 @@
       "published": "2026-12-07",
       "tag": "AI 활용",
       "description": "True 1x native pixel-art and transparent RGBA sprite generation on FLUX.2-klein-4B (CUDA & Apple Silicon MLX)",
-      "stars": 106,
+      "stars": 109,
       "language": "Python",
       "topics": [
         "ai-pixel-art",
@@ -1376,7 +1474,7 @@
       "published": "2026-12-07",
       "tag": "개발 도구",
       "description": "栖野 · AI 宠物数字孪生：真实猫狗照片建档、像素动画生成与中文 Windows 自主生活客户端。",
-      "stars": 46,
+      "stars": 48,
       "language": "C#",
       "topics": [
         "digital-twin",
@@ -1388,6 +1486,27 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-10T20:16:34+09:00"
+    },
+    {
+      "id": "github-e15eba01fd",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "facebookresearch/grog3d",
+      "url": "https://github.com/facebookresearch/grog3d",
+      "published": "2026-12-07",
+      "tag": "리서치",
+      "description": "Official pytorch implementation of \"Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views\"",
+      "stars": 47,
+      "language": "Python",
+      "topics": [
+        "3d-computer-vision",
+        "3d-generation",
+        "3d-reconstruction",
+        "generative-ai"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-13T18:59:00+09:00"
     },
     {
       "id": "hf-40bcf391c4",
@@ -1423,7 +1542,7 @@
       "published": "2026-12-06",
       "tag": "개발 도구",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 6367,
+      "stars": 6728,
       "language": "JavaScript",
       "topics": [
         "agentic-ai",
@@ -1448,7 +1567,7 @@
       "published": "2026-12-06",
       "tag": "개발 도구",
       "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
-      "stars": 419,
+      "stars": 506,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -1464,28 +1583,6 @@
       "collectedAt": "2026-12-09T16:39:59+09:00"
     },
     {
-      "id": "github-e95a8f5030",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "d3xvn/pawn",
-      "url": "https://github.com/d3xvn/pawn",
-      "published": "2026-12-06",
-      "tag": "리서치",
-      "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-      "stars": 364,
-      "language": "Python",
-      "topics": [
-        "ai",
-        "chess",
-        "chess-engine",
-        "llm",
-        "transformers"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-07T08:53:20+09:00"
-    },
-    {
       "id": "github-08928c0420",
       "source": "GitHub",
       "sourceKey": "github",
@@ -1495,7 +1592,7 @@
       "published": "2026-12-06",
       "tag": "개발 도구",
       "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "stars": 186,
+      "stars": 447,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -1511,6 +1608,28 @@
       "collectedAt": "2026-12-12T21:19:03+09:00"
     },
     {
+      "id": "github-e95a8f5030",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "d3xvn/pawn",
+      "url": "https://github.com/d3xvn/pawn",
+      "published": "2026-12-06",
+      "tag": "리서치",
+      "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+      "stars": 377,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "chess",
+        "chess-engine",
+        "llm",
+        "transformers"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-07T08:53:20+09:00"
+    },
+    {
       "id": "github-4cf5b582a4",
       "source": "GitHub",
       "sourceKey": "github",
@@ -1520,7 +1639,7 @@
       "published": "2026-12-06",
       "tag": "개발 도구",
       "description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
-      "stars": 176,
+      "stars": 179,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1545,7 +1664,7 @@
       "published": "2026-12-06",
       "tag": "개발 도구",
       "description": "한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다. Claude 스킬, ChatGPT·Gemini·MCP 지원",
-      "stars": 153,
+      "stars": 158,
       "language": "Python",
       "topics": [
         "claude",
@@ -1561,6 +1680,56 @@
       "collectedAt": "2026-12-09T16:39:59+09:00"
     },
     {
+      "id": "github-4713c06b6f",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "clipy-recorder/codex-screen-recorder",
+      "url": "https://github.com/clipy-recorder/codex-screen-recorder",
+      "published": "2026-12-06",
+      "tag": "개발 도구",
+      "description": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
+      "stars": 97,
+      "language": "PowerShell",
+      "topics": [
+        "agents-md",
+        "ai-agents",
+        "ai-screen-recorder",
+        "arec",
+        "bug-report",
+        "clipy",
+        "codex",
+        "codex-cli"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-13T18:59:00+09:00"
+    },
+    {
+      "id": "github-329d8f29e0",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "Elfonie/TypePatchLLM",
+      "url": "https://github.com/Elfonie/TypePatchLLM",
+      "published": "2026-12-06",
+      "tag": "개발 도구",
+      "description": "Recover C and C++ types locally in Ghidra. Query saved structs from your coding agent over MCP. No API key needed for type recovery.",
+      "stars": 92,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "binary-analysis",
+        "decompilation",
+        "gguf",
+        "ghidra",
+        "ghidra-plugin",
+        "llama-cpp",
+        "llm"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-13T18:59:00+09:00"
+    },
+    {
       "id": "github-3462c9f267",
       "source": "GitHub",
       "sourceKey": "github",
@@ -1570,7 +1739,7 @@
       "published": "2026-12-06",
       "tag": "개발 도구",
       "description": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
-      "stars": 73,
+      "stars": 89,
       "language": "Shell",
       "topics": [
         "ai-agents",
@@ -1595,7 +1764,7 @@
       "published": "2026-12-06",
       "tag": "개발 도구",
       "description": "Local-first, high-recall long-term memory engine for AI coding agents (Antigravity, Codex CLI, Cursor, OpenCode, and any MCP client) — built in Rust as a single SQLite-backed binary.",
-      "stars": 69,
+      "stars": 70,
       "language": "Rust",
       "topics": [
         "agent-memory",
