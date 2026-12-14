@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-13T18:59:00+09:00",
-  "since": "2026-12-06",
+  "updatedAt": "2026-12-14T19:42:43+09:00",
+  "since": "2026-12-07",
   "sources": {
     "OpenAI": "12건",
-    "Google DeepMind": "실패 (ParseError: not well-formed (invalid token): line 1, column 0)",
+    "Google DeepMind": "4건",
     "Hugging Face": "13건",
     "TLDR AI": "5건",
-    "GitHub": "49건"
+    "GitHub": "48건"
   },
-  "count": 452,
+  "count": 461,
   "items": [
     {
       "id": "github-c67584a4b2",
@@ -20,7 +20,7 @@
       "published": "2026-12-12",
       "tag": "개발 도구",
       "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-      "stars": 931,
+      "stars": 1020,
       "language": "Python",
       "topics": [
         "ai-trading",
@@ -45,7 +45,7 @@
       "published": "2026-12-12",
       "tag": "개발 도구",
       "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-      "stars": 605,
+      "stars": 740,
       "language": "Python",
       "topics": [
         "ai-coding",
@@ -95,7 +95,7 @@
       "published": "2026-12-12",
       "tag": "개발 도구",
       "description": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
-      "stars": 90,
+      "stars": 97,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -132,7 +132,7 @@
       "published": "2026-12-11",
       "tag": "개발 도구",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 5989,
+      "stars": 6478,
       "language": "Python",
       "topics": [
         "abliterated",
@@ -148,6 +148,31 @@
       "collectedAt": "2026-12-11T21:00:21+09:00"
     },
     {
+      "id": "github-2dbbe39fef",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "published": "2026-12-11",
+      "tag": "개발 도구",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "stars": 589,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-coding",
+        "ai-agents",
+        "code-review",
+        "context-engineering",
+        "large-language-models",
+        "llm-evaluation",
+        "prompt-engineering"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-14T19:42:43+09:00"
+    },
+    {
       "id": "github-4aa2d0c27d",
       "source": "GitHub",
       "sourceKey": "github",
@@ -157,7 +182,7 @@
       "published": "2026-12-11",
       "tag": "AI 모델",
       "description": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
-      "stars": 238,
+      "stars": 264,
       "language": "Python",
       "topics": [
         "abliteration",
@@ -180,7 +205,7 @@
       "published": "2026-12-11",
       "tag": "개발 도구",
       "description": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
-      "stars": 90,
+      "stars": 169,
       "language": "Python",
       "topics": [
         "agents",
@@ -313,7 +338,7 @@
       "published": "2026-12-10",
       "tag": "개발 도구",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-      "stars": 1141,
+      "stars": 1276,
       "language": null,
       "topics": [
         "agentic-ai",
@@ -328,6 +353,106 @@
       "collectedAt": "2026-12-11T21:00:21+09:00"
     },
     {
+      "id": "github-fa8ced3cde",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "HyunSeob/droidpod",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "published": "2026-12-10",
+      "tag": "개발 도구",
+      "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "stars": 221,
+      "language": "Java",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "ai-agents",
+        "android",
+        "android-automation",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-14T19:42:43+09:00"
+    },
+    {
+      "id": "github-61bd04cba3",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "Generated-Computers/GCPU",
+      "url": "https://github.com/Generated-Computers/GCPU",
+      "published": "2026-12-10",
+      "tag": "개발 도구",
+      "description": "The operating system for AI agents, running entirely inside the GPU.",
+      "stars": 199,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "coding-agents",
+        "inference",
+        "inference-engine",
+        "inference-server",
+        "llm",
+        "safety-critical-systems",
+        "sandboxing"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-14T19:42:43+09:00"
+    },
+    {
+      "id": "github-d8ce408c40",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "published": "2026-12-10",
+      "tag": "개발 도구",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "stars": 174,
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-14T19:42:43+09:00"
+    },
+    {
+      "id": "github-2126dcce05",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "OwariKunai/ai-clipping-generator",
+      "url": "https://github.com/OwariKunai/ai-clipping-generator",
+      "published": "2026-12-10",
+      "tag": "개발 도구",
+      "description": "AI Clipping Generator scans YouTube videos for highlights and renders vertical shorts.",
+      "stars": 110,
+      "language": "HTML",
+      "topics": [
+        "ai-clip-generator",
+        "ai-saas",
+        "content-repurposing",
+        "generative-ai",
+        "nextauth",
+        "nextjs",
+        "nextjs-boilerplate",
+        "opusclip-alternative"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-14T19:42:43+09:00"
+    },
+    {
       "id": "github-20bc40b24c",
       "source": "GitHub",
       "sourceKey": "github",
@@ -337,7 +462,7 @@
       "published": "2026-12-10",
       "tag": "리서치",
       "description": "🐯 RAG 🦊 Embeddings 🐷 Semantic 🦫 Search 🐣 Engineering 🦜 is 🐸 a 🦖 comprehensive 🐲 knowledge 🦋 and 🐍 engineering 🐙 dedicated 🌺 to 🐛 designing 🌹 implementing 🪲 evaluating 🏵 and 🐳 optimizing 🦆 intelligent 🦃 information 🐁 retrieval 🦥 systems 🦒",
-      "stars": 55,
+      "stars": 56,
       "language": null,
       "topics": [
         "embledded-system",
@@ -347,6 +472,27 @@
         "semantic-search",
         "semantic-ui",
         "semantic-web"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-12T21:19:03+09:00"
+    },
+    {
+      "id": "github-b3ab33db02",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "OpenDCAI/Coding2Anything",
+      "url": "https://github.com/OpenDCAI/Coding2Anything",
+      "published": "2026-12-10",
+      "tag": "개발 도구",
+      "description": "Coding2Anything: a survey of code as an interface for generation and control across seven application domains.",
+      "stars": 45,
+      "language": "HTML",
+      "topics": [
+        "code-generation",
+        "coding-agents",
+        "large-language-models",
+        "survey"
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-12T21:19:03+09:00"
@@ -375,27 +521,6 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-10T20:16:34+09:00"
-    },
-    {
-      "id": "github-b3ab33db02",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "OpenDCAI/Coding2Anything",
-      "url": "https://github.com/OpenDCAI/Coding2Anything",
-      "published": "2026-12-10",
-      "tag": "개발 도구",
-      "description": "Coding2Anything: a survey of code as an interface for generation and control across seven application domains.",
-      "stars": 41,
-      "language": "HTML",
-      "topics": [
-        "code-generation",
-        "coding-agents",
-        "large-language-models",
-        "survey"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-12T21:19:03+09:00"
     },
     {
       "id": "openai-550e879ddd",
@@ -563,7 +688,7 @@
       "published": "2026-12-09",
       "tag": "개발 도구",
       "description": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
-      "stars": 210,
+      "stars": 238,
       "language": "Python",
       "topics": [
         "3d-visualization",
@@ -788,7 +913,7 @@
       "published": "2026-12-09",
       "tag": "개발 도구",
       "description": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
-      "stars": 99,
+      "stars": 103,
       "language": "Go",
       "topics": [
         "ai-agents",
@@ -802,6 +927,31 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-10T20:16:34+09:00"
+    },
+    {
+      "id": "github-8ec9b414ae",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "SpaceZephyr/awesome-design-for-agents",
+      "url": "https://github.com/SpaceZephyr/awesome-design-for-agents",
+      "published": "2026-12-09",
+      "tag": "개발 도구",
+      "description": "818 tagged UI & motion design inspirations with bilingual breakdowns, 50 open-source Design Agent Skills, and 97 Design Engineering Tools for Claude Code, Codex & Cursor.",
+      "stars": 80,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "awesome",
+        "awesome-list",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-engineering",
+        "mcp"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-14T19:42:43+09:00"
     },
     {
       "id": "github-11838c419d",
@@ -898,7 +1048,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": 1117,
+      "stars": 1336,
       "language": "Rust",
       "topics": [
         "ai",
@@ -923,7 +1073,7 @@
       "published": "2026-12-08",
       "tag": "AI 활용",
       "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-      "stars": 364,
+      "stars": 396,
       "language": "Swift",
       "topics": [
         "apple-silicon",
@@ -939,30 +1089,6 @@
       "collectedAt": "2026-12-10T20:16:34+09:00"
     },
     {
-      "id": "github-2e95b48790",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "machina-exm/machinas-ugc-studio",
-      "url": "https://github.com/machina-exm/machinas-ugc-studio",
-      "published": "2026-12-08",
-      "tag": "개발 도구",
-      "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
-      "stars": 252,
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "ai-ugc",
-        "antigravity",
-        "claude-code",
-        "open-source",
-        "ugc",
-        "vidlab"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-09T16:39:59+09:00"
-    },
-    {
       "id": "github-f5a65b23c3",
       "source": "GitHub",
       "sourceKey": "github",
@@ -972,7 +1098,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
-      "stars": 237,
+      "stars": 296,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -987,6 +1113,30 @@
       "collectedAt": "2026-12-11T21:00:21+09:00"
     },
     {
+      "id": "github-2e95b48790",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "machina-exm/machinas-ugc-studio",
+      "url": "https://github.com/machina-exm/machinas-ugc-studio",
+      "published": "2026-12-08",
+      "tag": "개발 도구",
+      "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
+      "stars": 269,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "ai-ugc",
+        "antigravity",
+        "claude-code",
+        "open-source",
+        "ugc",
+        "vidlab"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-09T16:39:59+09:00"
+    },
+    {
       "id": "github-b6a50253ce",
       "source": "GitHub",
       "sourceKey": "github",
@@ -996,7 +1146,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "An agent skill for turning primary sources into short documentaries. Includes a playable example and a local FFmpeg reviewer.",
-      "stars": 175,
+      "stars": 181,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1011,31 +1161,6 @@
       "collectedAt": "2026-12-11T21:00:21+09:00"
     },
     {
-      "id": "github-5288e6aa67",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "AIFansX/Antigravity-Chrome",
-      "url": "https://github.com/AIFansX/Antigravity-Chrome",
-      "published": "2026-12-08",
-      "tag": "개발 도구",
-      "description": "反重力Chrome轻量化自动化插件 · Zero-dependency (<1MB), zero-debugger MV3 local MCP with ultra-low token workflows, 3-tab cap, background mode, allowlist/denylist & payment guard",
-      "stars": 127,
-      "language": "JavaScript",
-      "topics": [
-        "antigravity",
-        "browser-automation",
-        "chrome-extension",
-        "claude",
-        "codex",
-        "cursor",
-        "gemini",
-        "google-antigravity"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-10T20:16:34+09:00"
-    },
-    {
       "id": "github-e48f91181d",
       "source": "GitHub",
       "sourceKey": "github",
@@ -1045,7 +1170,7 @@
       "published": "2026-12-08",
       "tag": "AI 활용",
       "description": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
-      "stars": 127,
+      "stars": 145,
       "language": "Java",
       "topics": [
         "adreno",
@@ -1070,7 +1195,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple & medium tasks to OpenCode, Kilo, Gemini CLI, Claude & Codex via one Rust MCP server, CLI & TUI.",
-      "stars": 111,
+      "stars": 134,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -1084,6 +1209,31 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-12T21:19:03+09:00"
+    },
+    {
+      "id": "github-5288e6aa67",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "AIFansX/Antigravity-Chrome",
+      "url": "https://github.com/AIFansX/Antigravity-Chrome",
+      "published": "2026-12-08",
+      "tag": "개발 도구",
+      "description": "反重力Chrome轻量化自动化插件 · Zero-dependency (<1MB), zero-debugger MV3 local MCP with ultra-low token workflows, 3-tab cap, background mode, allowlist/denylist & payment guard",
+      "stars": 133,
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "browser-automation",
+        "chrome-extension",
+        "claude",
+        "codex",
+        "cursor",
+        "gemini",
+        "google-antigravity"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-10T20:16:34+09:00"
     },
     {
       "id": "github-579059ad35",
@@ -1105,6 +1255,31 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-09T16:39:59+09:00"
+    },
+    {
+      "id": "github-6971a72df9",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "Mr-Skeleton-Max/Ledger",
+      "url": "https://github.com/Mr-Skeleton-Max/Ledger",
+      "published": "2026-12-08",
+      "tag": "AI 모델",
+      "description": "Ledger: Sublinear KV-Cache Attention via Token Last Occurrences",
+      "stars": 102,
+      "language": "Python",
+      "topics": [
+        "attention-mechanism",
+        "kv-cache",
+        "large-language-models",
+        "length-extrapolation",
+        "long-context",
+        "machine-learning",
+        "sparse-attention",
+        "transformer"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-11T21:00:21+09:00"
     },
     {
       "id": "github-62fd9dc267",
@@ -1132,31 +1307,6 @@
       "collectedAt": "2026-12-12T21:19:03+09:00"
     },
     {
-      "id": "github-6971a72df9",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "Mr-Skeleton-Max/Ledger",
-      "url": "https://github.com/Mr-Skeleton-Max/Ledger",
-      "published": "2026-12-08",
-      "tag": "AI 모델",
-      "description": "Ledger: Sublinear KV-Cache Attention via Token Last Occurrences",
-      "stars": 83,
-      "language": "Python",
-      "topics": [
-        "attention-mechanism",
-        "kv-cache",
-        "large-language-models",
-        "length-extrapolation",
-        "long-context",
-        "machine-learning",
-        "sparse-attention",
-        "transformer"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-11T21:00:21+09:00"
-    },
-    {
       "id": "github-74669dd56a",
       "source": "GitHub",
       "sourceKey": "github",
@@ -1166,7 +1316,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "AblitModels is a unified AI API platform providing access to multiple AI models, including uncensored and abliterated LLMs. Built for developers, it simplifies model integration through a single API for AI applications, agents, and custom workflows.",
-      "stars": 59,
+      "stars": 67,
       "language": "Shell",
       "topics": [
         "abliterated-models",
@@ -1191,7 +1341,7 @@
       "published": "2026-12-08",
       "tag": "개발 도구",
       "description": "AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API.",
-      "stars": 58,
+      "stars": 67,
       "language": null,
       "topics": [
         "abliterated-models",
@@ -1216,7 +1366,7 @@
       "published": "2026-12-08",
       "tag": "AI 모델",
       "description": "Tiny native macOS Swift AI meeting assistant & free Cluely alternative — near-human local real-time bilingual translation, GPU transcription, local Micro-RAG & live web-search Q&A.",
-      "stars": 34,
+      "stars": 47,
       "language": "Swift",
       "topics": [
         "ai-meeting-assistant",
@@ -1301,7 +1451,7 @@
       "published": "2026-12-07",
       "tag": "개발 도구",
       "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "stars": 1438,
+      "stars": 1451,
       "language": null,
       "topics": [
         "3d-modeling",
@@ -1326,7 +1476,7 @@
       "published": "2026-12-07",
       "tag": "개발 도구",
       "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "stars": 716,
+      "stars": 717,
       "language": null,
       "topics": [
         "3d-modeling",
@@ -1340,6 +1490,31 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-08T09:03:26+09:00"
+    },
+    {
+      "id": "github-56562284a4",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "mirabase/mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "published": "2026-12-07",
+      "tag": "개발 도구",
+      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "stars": 202,
+      "language": "TypeScript",
+      "topics": [
+        "agent-memory",
+        "agentic-ai",
+        "ai-agents",
+        "ai-memory",
+        "claude-code",
+        "context-engineering",
+        "filesystem",
+        "knowledge-base"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-09T16:39:59+09:00"
     },
     {
       "id": "github-46f53f8733",
@@ -1367,29 +1542,54 @@
       "collectedAt": "2026-12-08T09:03:26+09:00"
     },
     {
-      "id": "github-56562284a4",
+      "id": "github-4eef2f05f8",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "mirabase/mirabase",
-      "url": "https://github.com/mirabase/mirabase",
+      "title": "Trip-com-Group/trip-deals-plugin",
+      "url": "https://github.com/Trip-com-Group/trip-deals-plugin",
       "published": "2026-12-07",
       "tag": "개발 도구",
-      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-      "stars": 159,
-      "language": "TypeScript",
+      "description": "Trip.com hotel and flight search plugin for AI agents (Agent Plugins v1)",
+      "stars": 134,
+      "language": null,
       "topics": [
-        "agent-memory",
-        "agentic-ai",
-        "ai-agents",
-        "ai-memory",
-        "claude-code",
-        "context-engineering",
-        "filesystem",
-        "knowledge-base"
+        "agent-plugins",
+        "flights",
+        "gemini-cli-extension",
+        "hermes-agent",
+        "hotels",
+        "mcp",
+        "openclaw",
+        "travel"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-12-09T16:39:59+09:00"
+      "collectedAt": "2026-12-14T19:42:43+09:00"
+    },
+    {
+      "id": "github-9a6400b05a",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "Scorp1o117/plinth",
+      "url": "https://github.com/Scorp1o117/plinth",
+      "published": "2026-12-07",
+      "tag": "개발 도구",
+      "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
+      "stars": 126,
+      "language": "Rust",
+      "topics": [
+        "gguf",
+        "inference-server",
+        "llama-cpp",
+        "llm",
+        "local-ai",
+        "openai-compatible",
+        "quantization",
+        "rust"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-14T19:42:43+09:00"
     },
     {
       "id": "github-43d2b9b459",
@@ -1401,7 +1601,7 @@
       "published": "2026-12-07",
       "tag": "AI 활용",
       "description": "True 1x native pixel-art and transparent RGBA sprite generation on FLUX.2-klein-4B (CUDA & Apple Silicon MLX)",
-      "stars": 109,
+      "stars": 111,
       "language": "Python",
       "topics": [
         "ai-pixel-art",
@@ -1426,7 +1626,7 @@
       "published": "2026-12-07",
       "tag": "개발 도구",
       "description": "Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa",
-      "stars": 101,
+      "stars": 102,
       "language": "Astro",
       "topics": [
         "agents",
@@ -1438,6 +1638,27 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-08T09:03:26+09:00"
+    },
+    {
+      "id": "github-e15eba01fd",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "facebookresearch/grog3d",
+      "url": "https://github.com/facebookresearch/grog3d",
+      "published": "2026-12-07",
+      "tag": "리서치",
+      "description": "Official pytorch implementation of \"Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views\"",
+      "stars": 80,
+      "language": "Python",
+      "topics": [
+        "3d-computer-vision",
+        "3d-generation",
+        "3d-reconstruction",
+        "generative-ai"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-13T18:59:00+09:00"
     },
     {
       "id": "github-cac2fc0e16",
@@ -1488,25 +1709,29 @@
       "collectedAt": "2026-12-10T20:16:34+09:00"
     },
     {
-      "id": "github-e15eba01fd",
+      "id": "github-825169e076",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "facebookresearch/grog3d",
-      "url": "https://github.com/facebookresearch/grog3d",
+      "title": "roborick/hermes-vault-memory",
+      "url": "https://github.com/roborick/hermes-vault-memory",
       "published": "2026-12-07",
-      "tag": "리서치",
-      "description": "Official pytorch implementation of \"Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views\"",
-      "stars": 47,
+      "tag": "개발 도구",
+      "description": "Memory bake-off for the Hermes agent, and a plain-Markdown vault memory plugin (session export + FTS5/BM25 search)",
+      "stars": 32,
       "language": "Python",
       "topics": [
-        "3d-computer-vision",
-        "3d-generation",
-        "3d-reconstruction",
-        "generative-ai"
+        "agent-memory",
+        "bm25",
+        "hermes-agent",
+        "llm-memory",
+        "memory-benchmark",
+        "obsidian",
+        "rag",
+        "sqlite-fts5"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-12-13T18:59:00+09:00"
+      "collectedAt": "2026-12-14T19:42:43+09:00"
     },
     {
       "id": "hf-40bcf391c4",
