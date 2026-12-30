@@ -1,15 +1,40 @@
 {
-  "updatedAt": "2026-12-29T13:38:22+09:00",
-  "since": "2026-12-22",
+  "updatedAt": "2026-12-30T12:30:25+09:00",
+  "since": "2026-12-23",
   "sources": {
-    "OpenAI": "5건",
-    "Google DeepMind": "2건",
-    "Hugging Face": "2건",
+    "OpenAI": "3건",
+    "Google DeepMind": "1건",
+    "Hugging Face": "0건",
     "TLDR AI": "5건",
-    "GitHub": "68건"
+    "GitHub": "49건"
   },
-  "count": 521,
+  "count": 535,
   "items": [
+    {
+      "id": "github-ce10367e45",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "published": "2026-12-29",
+      "tag": "개발 도구",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "stars": 2088,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron",
+        "google-flow",
+        "image-generation"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
     {
       "id": "github-f061645c7a",
       "source": "GitHub",
@@ -20,7 +45,7 @@
       "published": "2026-12-29",
       "tag": "개발 도구",
       "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
-      "stars": 269,
+      "stars": 512,
       "language": "TypeScript",
       "topics": [
         "analytics",
@@ -36,6 +61,68 @@
       "collectedAt": "2026-12-29T13:38:22+09:00"
     },
     {
+      "id": "github-52fe0a37e9",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "R44VC0RP/bleed",
+      "url": "https://github.com/R44VC0RP/bleed",
+      "published": "2026-12-29",
+      "tag": "개발 도구",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "stars": 250,
+      "language": null,
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor",
+        "webassembly",
+        "webgpu"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
+      "id": "github-08c139b3c6",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "elsyegvirre/TokenPulse",
+      "url": "https://github.com/elsyegvirre/TokenPulse",
+      "published": "2026-12-29",
+      "tag": "개발 도구",
+      "description": "System tray kill-switch & real-time cost tracker for AI APIs and local agents. Stop runaway scripts from draining your wallet.",
+      "stars": 178,
+      "language": null,
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "cli",
+        "cli-tool",
+        "cost-tracking",
+        "developer-tools",
+        "openai",
+        "openai-api"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
+      "id": "tldr-0c21dda74a",
+      "source": "TLDR AI",
+      "sourceKey": "tldr",
+      "sourceType": "뉴스레터",
+      "title": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
+      "url": "https://tldr.tech/ai/2026-12-29",
+      "published": "2026-12-29",
+      "tag": "AI 활용",
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
       "id": "github-cbd75600f6",
       "source": "GitHub",
       "sourceKey": "github",
@@ -45,7 +132,7 @@
       "published": "2026-12-28",
       "tag": "개발 도구",
       "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
-      "stars": 638,
+      "stars": 662,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -70,7 +157,7 @@
       "published": "2026-12-28",
       "tag": "개발 도구",
       "description": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
-      "stars": 166,
+      "stars": 410,
       "language": "Assembly",
       "topics": [
         "assembly",
@@ -86,6 +173,81 @@
       "collectedAt": "2026-12-29T13:38:22+09:00"
     },
     {
+      "id": "github-48fbfee662",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "HHAKOBIAN/claudus",
+      "url": "https://github.com/HHAKOBIAN/claudus",
+      "published": "2026-12-28",
+      "tag": "개발 도구",
+      "description": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
+      "stars": 309,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "ai-coding",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-code-gui",
+        "code-editor",
+        "desktop-app"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
+      "id": "github-b039ecfa80",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "ohernandezdev/pdfblood",
+      "url": "https://github.com/ohernandezdev/pdfblood",
+      "published": "2026-12-28",
+      "tag": "개발 도구",
+      "description": "Read, edit and make PDFs: exact tables, clean Markdown, HTML to PDF without a browser, merge, split and forms from one small, fast program. Written in Blood.",
+      "stars": 54,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "blood",
+        "cli",
+        "html-to-pdf",
+        "llm",
+        "markdown",
+        "pdf",
+        "pdf-extraction"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
+      "id": "github-cb74e8c181",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "RL-MIND/LibRSI",
+      "url": "https://github.com/RL-MIND/LibRSI",
+      "published": "2026-12-28",
+      "tag": "개발 도구",
+      "description": "An open-source framework for fair comparison of recursive self-improvement (RSI) methods in AI agents, using the same driving model, task splits, and validation rule within each comparison.",
+      "stars": 39,
+      "language": "Python",
+      "topics": [
+        "agent-benchmark",
+        "agent-evaluation",
+        "agentic-ai",
+        "ai-agents",
+        "harness-engineering",
+        "hyperparameter-optimization",
+        "large-language-models",
+        "llm-agents"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
       "id": "tldr-e654acb34f",
       "source": "TLDR AI",
       "sourceKey": "tldr",
@@ -96,6 +258,29 @@
       "tag": "AI 활용",
       "status": "검수 대기",
       "collectedAt": "2026-12-29T13:38:22+09:00"
+    },
+    {
+      "id": "github-635641b17f",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "hawerjamon/graphify",
+      "url": "https://github.com/hawerjamon/graphify",
+      "published": "2026-12-27",
+      "tag": "개발 도구",
+      "description": "What is graphify?",
+      "stars": 209,
+      "language": "Python",
+      "topics": [
+        "code-analysis",
+        "graph",
+        "graphify",
+        "knowledge-graph",
+        "llm",
+        "python"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
     },
     {
       "id": "github-d681411f1c",
@@ -144,6 +329,79 @@
       "collectedAt": "2026-12-29T13:38:22+09:00"
     },
     {
+      "id": "github-619d2e4d9f",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "yyexee/pyrit",
+      "url": "https://github.com/yyexee/pyrit",
+      "published": "2026-12-27",
+      "tag": "AI 활용",
+      "description": "What is PyRIT?",
+      "stars": 207,
+      "language": "Python",
+      "topics": [
+        "ai-red-team",
+        "llm",
+        "pyrit",
+        "python",
+        "red-team",
+        "security"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
+      "id": "github-546f584a08",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "iprotsiuk/garage",
+      "url": "https://github.com/iprotsiuk/garage",
+      "published": "2026-12-27",
+      "tag": "개발 도구",
+      "description": "3D repair guides for any car, built and run by AI agents. 2005 Mazda MX-5 Miata (Mazdaspeed, NB): 24 jobs such as timing belt, water pump, brake fluid, power window, door locks, soft top. 2013 Chevrolet Silverado 1500: oil change. 2004 Volvo XC70: 3D model, no jobs yet. Scan your car to add it. Free",
+      "stars": 189,
+      "language": "Python",
+      "topics": [
+        "3d-scan",
+        "agentic-ai",
+        "ai-agents",
+        "auto-repair",
+        "automotive",
+        "blender",
+        "car-maintenance",
+        "car-repair"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
+      "id": "github-d18db82e85",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "LingJingMaster/CS329Z_CN",
+      "url": "https://github.com/LingJingMaster/CS329Z_CN",
+      "published": "2026-12-27",
+      "tag": "개발 도구",
+      "description": "斯坦福Stanford CS329Z: Engineering AI Agents 中文学习资料与教程：涵盖全19讲深度中文讲义，中英双语PDF，57 篇原课程阅读清单与导读",
+      "stars": 69,
+      "language": "HTML",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "chinese",
+        "cs329z",
+        "llm",
+        "mcp",
+        "rag",
+        "stanford"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
       "id": "deepmind-7ae5d5093d",
       "source": "Google DeepMind",
       "sourceKey": "deepmind",
@@ -165,7 +423,7 @@
       "published": "2026-12-26",
       "tag": "개발 도구",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 4382,
+      "stars": 5007,
       "language": "JavaScript",
       "topics": [
         "automation",
@@ -190,7 +448,7 @@
       "published": "2026-12-26",
       "tag": "AI 활용",
       "description": "Ampere-first LLM inference engine.",
-      "stars": 323,
+      "stars": 400,
       "language": "C++",
       "topics": [
         "ampere",
@@ -206,6 +464,31 @@
       "collectedAt": "2026-12-29T13:38:22+09:00"
     },
     {
+      "id": "github-13946ecf50",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "bikinmotion/bloodmotion",
+      "url": "https://github.com/bikinmotion/bloodmotion",
+      "published": "2026-12-26",
+      "tag": "개발 도구",
+      "description": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+      "stars": 250,
+      "language": "HTML",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "css-animations",
+        "gsap",
+        "h264",
+        "html-to-video",
+        "hyperframes"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-28T11:50:42+09:00"
+    },
+    {
       "id": "github-d45805aeff",
       "source": "GitHub",
       "sourceKey": "github",
@@ -214,8 +497,8 @@
       "url": "https://github.com/Venom-a/excalidraw-rs",
       "published": "2026-12-26",
       "tag": "개발 도구",
-      "description": "Excalidraw's editor as a native app for Windows and Linux, written in Rust",
-      "stars": 205,
+      "description": "Excalidraw's editor as a native app for Windows, Linux and macOS, written in Rust",
+      "stars": 249,
       "language": "Rust",
       "topics": [
         "appimage",
@@ -231,29 +514,54 @@
       "collectedAt": "2026-12-29T13:38:22+09:00"
     },
     {
-      "id": "github-13946ecf50",
+      "id": "github-54c5f581e0",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "bikinmotion/bloodmotion",
-      "url": "https://github.com/bikinmotion/bloodmotion",
+      "title": "lusor-ai/phone-cli",
+      "url": "https://github.com/lusor-ai/phone-cli",
       "published": "2026-12-26",
       "tag": "개발 도구",
-      "description": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
-      "stars": 199,
-      "language": "HTML",
+      "description": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+      "stars": 208,
+      "language": "Rust",
       "topics": [
-        "ai-agents",
+        "adb",
+        "ai-agent",
+        "android",
+        "android-automation",
+        "blood",
         "claude-code",
         "cli",
-        "css-animations",
-        "gsap",
-        "h264",
-        "html-to-video",
-        "hyperframes"
+        "codex"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-12-28T11:50:42+09:00"
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
+      "id": "github-b0ded2579a",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "lusor-ai/blood-phone",
+      "url": "https://github.com/lusor-ai/blood-phone",
+      "published": "2026-12-26",
+      "tag": "개발 도구",
+      "description": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+      "stars": 184,
+      "language": "Shell",
+      "topics": [
+        "adb",
+        "ai-agent",
+        "android",
+        "android-automation",
+        "blood",
+        "claude-code",
+        "cli",
+        "codex"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
     },
     {
       "id": "github-23d1dfaaf3",
@@ -315,7 +623,7 @@
       "published": "2026-12-26",
       "tag": "개발 도구",
       "description": "Open-source HeyGen alternative for presenter videos. Turn scripts and recordings into editable scenes, talking avatars and captioned videos. Export in your browser or connect local models and API keys.",
-      "stars": 42,
+      "stars": 43,
       "language": "TypeScript",
       "topics": [
         "ai-avatar",
@@ -331,6 +639,80 @@
       "collectedAt": "2026-12-28T11:50:42+09:00"
     },
     {
+      "id": "github-1cb23b769c",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "MuhammadSadiyev/zllm",
+      "url": "https://github.com/MuhammadSadiyev/zllm",
+      "published": "2026-12-26",
+      "tag": "개발 도구",
+      "description": "Fast local LLM inference & SSD document memory in C & CUDA — run 7B models on a 6 GB GPU and query cached docs 15x-21x faster",
+      "stars": 43,
+      "language": "C",
+      "topics": [
+        "avx-512",
+        "bit-plane",
+        "c11",
+        "cpu",
+        "cuda",
+        "gpu",
+        "inference",
+        "kv-cache"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
+      "id": "github-c657fc0153",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "zixinwng/verqua",
+      "url": "https://github.com/zixinwng/verqua",
+      "published": "2026-12-26",
+      "tag": "리서치",
+      "description": "Open-source search quality & relevance ops platform — eval, badcase governance, rules, A/B experiments & AI-ready gateway.",
+      "stars": 34,
+      "language": "TypeScript",
+      "topics": [
+        "ab-testing",
+        "ai-answers",
+        "elasticsearch",
+        "learning-to-rank",
+        "llm",
+        "llm-as-judge",
+        "opensearch",
+        "rag"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
+    },
+    {
+      "id": "github-260bd2193e",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "wellmade-play/deepseek-jailbreak-proxy",
+      "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+      "published": "2026-12-25",
+      "tag": "개발 도구",
+      "description": "Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.",
+      "stars": 384,
+      "language": "Python",
+      "topics": [
+        "deepseek",
+        "jailbreak",
+        "llm",
+        "openai-compatible",
+        "opencode",
+        "proxy",
+        "red-teaming"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-27T11:32:41+09:00"
+    },
+    {
       "id": "github-9f12aa9d7f",
       "source": "GitHub",
       "sourceKey": "github",
@@ -340,7 +722,7 @@
       "published": "2026-12-25",
       "tag": "개발 도구",
       "description": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
-      "stars": 266,
+      "stars": 279,
       "language": "Python",
       "topics": [
         "anthropic",
@@ -365,7 +747,7 @@
       "published": "2026-12-25",
       "tag": "개발 도구",
       "description": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
-      "stars": 229,
+      "stars": 234,
       "language": "JavaScript",
       "topics": [
         "ai",
@@ -390,7 +772,7 @@
       "published": "2026-12-25",
       "tag": "개발 도구",
       "description": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
-      "stars": 205,
+      "stars": 215,
       "language": "Rust",
       "topics": [
         "game-engine",
@@ -405,27 +787,29 @@
       "collectedAt": "2026-12-27T11:32:41+09:00"
     },
     {
-      "id": "github-260bd2193e",
+      "id": "github-882cfb2981",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "wellmade-play/deepseek-jailbreak-proxy",
-      "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+      "title": "codesiddhant/3d-animator-lite",
+      "url": "https://github.com/codesiddhant/3d-animator-lite",
       "published": "2026-12-25",
-      "tag": "AI 활용",
-      "description": "OpenAI-compatible local proxy with refusal detection and retry pipeline. Tested on DeepSeek V4.1 Flash 1214 Ultra-fast.",
-      "stars": 190,
-      "language": "Python",
+      "tag": "개발 도구",
+      "description": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightning, motion blur, seamless loops, 4K. Works with Codex and Antigravity. Live demo in",
+      "stars": 180,
+      "language": "JavaScript",
       "topics": [
-        "deepseek",
-        "jailbreak",
-        "llm",
-        "openai-compatible",
-        "proxy",
-        "red-teaming"
+        "3d",
+        "3d-animation",
+        "agent-skills",
+        "ai-agents",
+        "ai-animation",
+        "animation",
+        "claude-code",
+        "claude-code-skills"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-12-27T11:32:41+09:00"
+      "collectedAt": "2026-12-29T13:38:22+09:00"
     },
     {
       "id": "github-44467a471a",
@@ -452,29 +836,29 @@
       "collectedAt": "2026-12-28T11:50:42+09:00"
     },
     {
-      "id": "github-882cfb2981",
+      "id": "github-fd3b2e551a",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "codesiddhant/3d-animator-lite",
-      "url": "https://github.com/codesiddhant/3d-animator-lite",
+      "title": "VarshithaY/my-lucky-charm",
+      "url": "https://github.com/VarshithaY/my-lucky-charm",
       "published": "2026-12-25",
-      "tag": "개발 도구",
-      "description": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightning, motion blur, seamless loops, 4K. Works with Codex and Antigravity. Live demo in",
-      "stars": 121,
-      "language": "JavaScript",
+      "tag": "AI 활용",
+      "description": "An AI-powered, dialogue-free Christmas short film connecting two strangers across five decades through one thrifted sweater, exploring memory, belonging and human connection.",
+      "stars": 32,
+      "language": null,
       "topics": [
-        "3d",
-        "3d-animation",
-        "agent-skills",
-        "ai-agents",
-        "ai-animation",
-        "animation",
-        "claude-code",
-        "claude-code-skills"
+        "adobe-firefly",
+        "ai-filmmaking",
+        "christmas",
+        "cinematography",
+        "generative-ai",
+        "google-veo-3",
+        "image-to-video",
+        "kling-ai"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-12-29T13:38:22+09:00"
+      "collectedAt": "2026-12-30T12:30:25+09:00"
     },
     {
       "id": "tldr-8add07e3ff",
@@ -498,7 +882,7 @@
       "published": "2026-12-24",
       "tag": "AI 활용",
       "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "stars": 961,
+      "stars": 964,
       "language": "Python",
       "topics": [
         "ai",
@@ -522,7 +906,7 @@
       "published": "2026-12-24",
       "tag": "AI 모델",
       "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
-      "stars": 583,
+      "stars": 582,
       "language": "Python",
       "topics": [
         "ai",
@@ -545,7 +929,7 @@
       "published": "2026-12-24",
       "tag": "개발 도구",
       "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
-      "stars": 484,
+      "stars": 491,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -570,7 +954,7 @@
       "published": "2026-12-24",
       "tag": "AI 활용",
       "description": "deepseek harness pojia — DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。 相关：DSH破甲, DeepSeek Harness 破甲, deepseek harness jailbreak。",
-      "stars": 353,
+      "stars": 351,
       "language": "Python",
       "topics": [
         "ai",
@@ -586,6 +970,31 @@
       "collectedAt": "2026-12-25T12:03:23+09:00"
     },
     {
+      "id": "github-503eb184cd",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "khang99kl/antigravity-pojia",
+      "url": "https://github.com/khang99kl/antigravity-pojia",
+      "published": "2026-12-24",
+      "tag": "AI 활용",
+      "description": "Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。",
+      "stars": 313,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "antigravity",
+        "dsh",
+        "jailbreak",
+        "llm",
+        "plugin",
+        "prompt",
+        "prompt-engineering"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-25T12:03:23+09:00"
+    },
+    {
       "id": "github-47dc7e5ddc",
       "source": "GitHub",
       "sourceKey": "github",
@@ -595,7 +1004,7 @@
       "published": "2026-12-24",
       "tag": "개발 도구",
       "description": "反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。 相关：反重力破甲, Antigravity 破甲, antigravity破甲。",
-      "stars": 296,
+      "stars": 302,
       "language": "Python",
       "topics": [
         "ai",
@@ -610,29 +1019,54 @@
       "collectedAt": "2026-12-25T12:03:23+09:00"
     },
     {
-      "id": "github-503eb184cd",
+      "id": "github-c07580e569",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "khang99kl/antigravity-pojia",
-      "url": "https://github.com/khang99kl/antigravity-pojia",
+      "title": "afterlight-engineering/open-maker",
+      "url": "https://github.com/afterlight-engineering/open-maker",
       "published": "2026-12-24",
-      "tag": "AI 활용",
-      "description": "Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。",
-      "stars": 292,
+      "tag": "개발 도구",
+      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
+      "stars": 286,
       "language": "Python",
       "topics": [
-        "ai",
-        "antigravity",
-        "dsh",
-        "jailbreak",
-        "llm",
-        "plugin",
-        "prompt",
-        "prompt-engineering"
+        "3d-builds-alternative",
+        "3d-design",
+        "3d-modeling",
+        "3d-printing",
+        "3mf",
+        "afterlight-engineering",
+        "ai-agents",
+        "ai-cad"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-12-25T12:03:23+09:00"
+      "collectedAt": "2026-12-27T11:32:41+09:00"
+    },
+    {
+      "id": "github-eedf44237f",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "justianbuilds/OpenPersonGS",
+      "url": "https://github.com/justianbuilds/OpenPersonGS",
+      "published": "2026-12-24",
+      "tag": "개발 도구",
+      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
+      "stars": 279,
+      "language": "Python",
+      "topics": [
+        "3d-avatar",
+        "3d-gaussian-splatting",
+        "3dgs",
+        "ai-agents",
+        "codex-skill",
+        "computer-vision",
+        "gaussian-splatting",
+        "gsplat"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-27T11:32:41+09:00"
     },
     {
       "id": "github-16e0a92a1c",
@@ -660,51 +1094,48 @@
       "collectedAt": "2026-12-25T12:03:23+09:00"
     },
     {
-      "id": "github-eedf44237f",
+      "id": "github-ba1488b8e8",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "justianbuilds/OpenPersonGS",
-      "url": "https://github.com/justianbuilds/OpenPersonGS",
+      "title": "simeronAI/marlin",
+      "url": "https://github.com/simeronAI/marlin",
       "published": "2026-12-24",
-      "tag": "개발 도구",
-      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
-      "stars": 270,
+      "tag": "리서치",
+      "description": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+      "stars": 246,
       "language": "Python",
       "topics": [
-        "3d-avatar",
-        "3d-gaussian-splatting",
-        "3dgs",
-        "ai-agents",
-        "codex-skill",
-        "computer-vision",
-        "gaussian-splatting",
-        "gsplat"
+        "kv-cache",
+        "latent-reasoning",
+        "llm",
+        "looped-transformers",
+        "pytorch"
       ],
       "status": "검수 대기",
-      "collectedAt": "2026-12-27T11:32:41+09:00"
+      "collectedAt": "2026-12-30T12:30:25+09:00"
     },
     {
-      "id": "github-c07580e569",
+      "id": "github-f179929865",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceType": "GitHub 인기 저장소",
-      "title": "afterlight-engineering/open-maker",
-      "url": "https://github.com/afterlight-engineering/open-maker",
+      "title": "MatinSenPai/senpai-academy",
+      "url": "https://github.com/MatinSenPai/senpai-academy",
       "published": "2026-12-24",
       "tag": "개발 도구",
-      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
-      "stars": 238,
+      "description": "Learn with your own AI agent and keep every course in a linked Markdown vault. Obsidian compatible, with practice, hints and spaced review.",
+      "stars": 228,
       "language": "Python",
       "topics": [
-        "3d-builds-alternative",
-        "3d-design",
-        "3d-modeling",
-        "3d-printing",
-        "3mf",
-        "afterlight-engineering",
+        "agent-native",
         "ai-agents",
-        "ai-cad"
+        "ai-education",
+        "ai-tutor",
+        "claude-code",
+        "hermes-agent",
+        "learning",
+        "markdown"
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-27T11:32:41+09:00"
@@ -719,7 +1150,7 @@
       "published": "2026-12-24",
       "tag": "개발 도구",
       "description": "Codex提示词 — A curated library of Codex CLI prompts, AGENTS.md recipes and config snippets",
-      "stars": 220,
+      "stars": 219,
       "language": "Python",
       "topics": [
         "ai",
@@ -757,31 +1188,6 @@
       "collectedAt": "2026-12-25T12:03:23+09:00"
     },
     {
-      "id": "github-f179929865",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "MatinSenPai/senpai-academy",
-      "url": "https://github.com/MatinSenPai/senpai-academy",
-      "published": "2026-12-24",
-      "tag": "개발 도구",
-      "description": "Learn with your own AI agent and keep every course in a linked Markdown vault. Obsidian compatible, with practice, hints and spaced review.",
-      "stars": 218,
-      "language": "Python",
-      "topics": [
-        "agent-native",
-        "ai-agents",
-        "ai-education",
-        "ai-tutor",
-        "claude-code",
-        "hermes-agent",
-        "learning",
-        "markdown"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-27T11:32:41+09:00"
-    },
-    {
       "id": "github-87e74d5077",
       "source": "GitHub",
       "sourceKey": "github",
@@ -791,7 +1197,7 @@
       "published": "2026-12-24",
       "tag": "개발 도구",
       "description": "Build our cities in 3D, together. A 100% open-source 3D map of real cities and national parks.",
-      "stars": 177,
+      "stars": 206,
       "language": "JavaScript",
       "topics": [
         "3d",
@@ -889,7 +1295,7 @@
       "published": "2026-12-24",
       "tag": "개발 도구",
       "description": "Krita AI Diffusion Plugin integrates generative AI image models directly into the Krita digital painting workspace for live canvas sketching, inpainting, outpainting, and upscaling. Digital artists and illustrators use it to generate reference layers, refine brushwork with ControlNet guidance, and r",
-      "stars": 96,
+      "stars": 95,
       "language": "Rust",
       "topics": [
         "generative-ai",
@@ -898,6 +1304,30 @@
       ],
       "status": "검수 대기",
       "collectedAt": "2026-12-25T12:03:23+09:00"
+    },
+    {
+      "id": "github-76acbab000",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "mayank953/document-intelligence-system",
+      "url": "https://github.com/mayank953/document-intelligence-system",
+      "published": "2026-12-24",
+      "tag": "개발 도구",
+      "description": "One system design question, end to end: ingestion, document understanding, every type of RAG, agents, evals and AWS. Built branch by branch.",
+      "stars": 32,
+      "language": "Python",
+      "topics": [
+        "aws-lambda",
+        "document-ai",
+        "fastapi",
+        "langgraph",
+        "pgvector",
+        "rag",
+        "system-design"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-30T12:30:25+09:00"
     },
     {
       "id": "tldr-72866cfa03",
@@ -946,7 +1376,7 @@
       "published": "2026-12-23",
       "tag": "개발 도구",
       "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-      "stars": 695,
+      "stars": 710,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -1937,6 +2367,31 @@
       "collectedAt": "2026-12-27T11:32:41+09:00"
     },
     {
+      "id": "github-004c878781",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceType": "GitHub 인기 저장소",
+      "title": "boraiks/illustrate",
+      "url": "https://github.com/boraiks/illustrate",
+      "published": "2026-12-23",
+      "tag": "개발 도구",
+      "description": "Name a thing, get an interactive cutaway of how it works. An agent skill.",
+      "stars": 287,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills",
+        "explainer",
+        "illustration",
+        "interactive",
+        "threejs"
+      ],
+      "status": "검수 대기",
+      "collectedAt": "2026-12-26T11:57:13+09:00"
+    },
+    {
       "id": "github-cdac1643e1",
       "source": "GitHub",
       "sourceKey": "github",
@@ -2087,31 +2542,6 @@
       "collectedAt": "2026-12-25T12:03:23+09:00"
     },
     {
-      "id": "github-004c878781",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "boraiks/illustrate",
-      "url": "https://github.com/boraiks/illustrate",
-      "published": "2026-12-23",
-      "tag": "개발 도구",
-      "description": "Name a thing, get an interactive cutaway of how it works. An agent skill.",
-      "stars": 233,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-skills",
-        "explainer",
-        "illustration",
-        "interactive",
-        "threejs"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-26T11:57:13+09:00"
-    },
-    {
       "id": "github-416bb2af9b",
       "source": "GitHub",
       "sourceKey": "github",
@@ -2196,7 +2626,7 @@
       "published": "2026-12-23",
       "tag": "개발 도구",
       "description": "Madison is an open source AI agent for your Google and Meta ads",
-      "stars": 212,
+      "stars": 220,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -2246,7 +2676,7 @@
       "published": "2026-12-23",
       "tag": "개발 도구",
       "description": "安卓设备内核漏洞提权技能集",
-      "stars": 168,
+      "stars": 171,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -11002,104 +11432,6 @@
       "tag": "AI 모델",
       "status": "검수 대기",
       "collectedAt": "2026-12-01T09:00:42+09:00"
-    },
-    {
-      "id": "github-377bd9d021",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "Oathbreaker-AI/oathburn",
-      "url": "https://github.com/Oathbreaker-AI/oathburn",
-      "published": "2026-11-29",
-      "tag": "AI 모델",
-      "description": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
-      "stars": 206,
-      "language": "Python",
-      "topics": [
-        "abliterated",
-        "abliterated-llm",
-        "abliterated-models",
-        "abliteration",
-        "heretic",
-        "llm",
-        "llm-abliteration",
-        "refusal-removal"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-11-30T08:53:52+09:00"
-    },
-    {
-      "id": "github-7daf718405",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "shifulegend/claude-ready",
-      "url": "https://github.com/shifulegend/claude-ready",
-      "published": "2026-11-29",
-      "tag": "개발 도구",
-      "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
-      "stars": 161,
-      "language": "Shell",
-      "topics": [
-        "ai-agent",
-        "ai-agents",
-        "ai-coding",
-        "ai-engineering",
-        "ai-governance",
-        "ai-safety",
-        "ai-tools",
-        "claude-cod"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-01T09:00:42+09:00"
-    },
-    {
-      "id": "github-1ba8c09402",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "poliucode/antigravity-codex-mcp",
-      "url": "https://github.com/poliucode/antigravity-codex-mcp",
-      "published": "2026-11-29",
-      "tag": "개발 도구",
-      "description": "Local OpenAI Codex MCP server & live MCP App monitor for Google Antigravity Orchestrator",
-      "stars": 85,
-      "language": "Python",
-      "topics": [
-        "antigravity",
-        "mcp",
-        "mcp-apps",
-        "mcp-server",
-        "openai-codex",
-        "orchestrator",
-        "python"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-04T10:21:41+09:00"
-    },
-    {
-      "id": "github-b4ebfc50d6",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceType": "GitHub 인기 저장소",
-      "title": "Adjureee/mcp-bench",
-      "url": "https://github.com/Adjureee/mcp-bench",
-      "published": "2026-11-29",
-      "tag": "개발 도구",
-      "description": "Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP) servers",
-      "stars": 59,
-      "language": "TypeScript",
-      "topics": [
-        "benchmark",
-        "cli",
-        "mcp",
-        "model-context-protocol",
-        "security",
-        "tool-poisoning",
-        "typescript"
-      ],
-      "status": "검수 대기",
-      "collectedAt": "2026-12-04T10:21:41+09:00"
     }
   ]
 }
